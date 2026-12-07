@@ -24,13 +24,15 @@ Known-position erasure has rate $`1-p`$. The additional leading loss comes from 
 For fixed local dimension $`d\ge2`$, define $`h_2`$ as the binary entropy and $`C_d=6/(1-1/d)^3`$. The explicit capacity bounds are
 
 ```math
+\begin{gathered}
 \max\!\left\{0,(1-p)\log_2d-\frac12h_2(p)\right\}
-\le Q_E^{\mathrm{del}}(p;d)
-\le
+\le Q_E^{\mathrm{del}}(p;d),\\
+Q_E^{\mathrm{del}}(p;d)\le
 \min\!\left\{
 (1-p)\log_2d,
 (1-p)\log_2d-\frac12h_2(p)+\frac p2\log_2C_d
 \right\}.
+\end{gathered}
 ```
 
 The constant is deliberately loose: the gap between the two nontrivial bounds is linear in $`p`$, so they determine the leading $`p\log(1/p)`$ term without determining its linear correction. The exact capacity at a general positive deletion probability remains open.
