@@ -467,7 +467,7 @@
       "path": "science/coding-theorems.md",
       "index": 34,
       "source_sha256": "111b50ea07a1fd7fcd56d330c1e31ed0d2d81944de69f73b63221f2151b6cdbf",
-      "expected_text": "\n  \n    τ\n    T\n  \n  <\n  ϵ\n  <\n  1\n"
+      "expected_text": "\n  \n    \n      \n        (\n      \n    \n  \n  \n    τ\n    T\n  \n  <\n  ϵ\n  <\n  1\n"
     },
     {
       "path": "science/coding-theorems.md",
