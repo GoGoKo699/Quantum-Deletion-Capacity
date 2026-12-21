@@ -17,7 +17,7 @@
       "path": "README.md",
       "index": 25,
       "source_sha256": "3d1d595f14658662325f72dc73c1e8068938ab077b1ebbb3f3fc85c3aa5dd18e",
-      "expected_text": "\n  ∥\n  \n    J\n    \n      n\n      ,\n      k\n    \n  \n  \n    ∥\n    ∞\n  \n  ≤\n  \n    \n      C\n      d\n      k\n    \n    \n      \n        d\n        k\n      \n      \n        \n          (\n        \n        \n          n\n          k\n        \n        \n          )\n        \n      \n    \n  \n  .\n"
+      "expected_text": "\n  ‖\n  \n    J\n    \n      n\n      ,\n      k\n    \n  \n  \n    ‖\n    ∞\n  \n  ≤\n  \n    \n      C\n      d\n      k\n    \n    \n      \n        d\n        k\n      \n      \n        \n          (\n        \n        \n          n\n          k\n        \n        \n          )\n        \n      \n    \n  \n  .\n"
     },
     {
       "path": "learning/README.md",
@@ -47,7 +47,7 @@
       "path": "learning/anchor.md",
       "index": 25,
       "source_sha256": "5daef9faf2fd0a947bfef97d2d654850123ce08f8cedbb42ca1cce19016eb734",
-      "expected_text": "\n  \n    ϵ\n    ⋄\n  \n  =\n  \n    \n      1\n      2\n    \n  \n  ∥\n  \n    T\n  \n  −\n  \n    \n      id\n    \n    K\n  \n  \n    ∥\n    ⋄\n  \n"
+      "expected_text": "\n  \n    ϵ\n    ⋄\n  \n  =\n  \n    \n      1\n      2\n    \n  \n  ‖\n  \n    T\n  \n  −\n  \n    \n      id\n    \n    K\n  \n  \n    ‖\n    ⋄\n  \n"
     },
     {
       "path": "learning/anchor.md",
@@ -89,7 +89,7 @@
       "path": "learning/bridge.md",
       "index": 50,
       "source_sha256": "c18b73e94acb13cb627827585884a1de708f75def14e067f712e499390f939a0",
-      "expected_text": "\n  ∥\n  \n    J\n    \n      n\n      ,\n      k\n    \n  \n  \n    ∥\n    ∞\n  \n  ≤\n  \n    \n      C\n      d\n      k\n    \n    \n      \n        d\n        k\n      \n      \n        \n          (\n        \n        \n          n\n          k\n        \n        \n          )\n        \n      \n    \n  \n  ,\n  \n    \n  \n  \n    C\n    d\n  \n  =\n  \n    6\n    \n      (\n      1\n      −\n      1\n      \n        /\n      \n      d\n      \n        )\n        3\n      \n    \n  \n  ≤\n  48.\n"
+      "expected_text": "\n  ‖\n  \n    J\n    \n      n\n      ,\n      k\n    \n  \n  \n    ‖\n    ∞\n  \n  ≤\n  \n    \n      C\n      d\n      k\n    \n    \n      \n        d\n        k\n      \n      \n        \n          (\n        \n        \n          n\n          k\n        \n        \n          )\n        \n      \n    \n  \n  ,\n  \n    \n  \n  \n    C\n    d\n  \n  =\n  \n    6\n    \n      (\n      1\n      −\n      1\n      \n        /\n      \n      d\n      \n        )\n        3\n      \n    \n  \n  ≤\n  48.\n"
     },
     {
       "path": "learning/bridge.md",
@@ -125,7 +125,7 @@
       "path": "learning/bridge.md",
       "index": 77,
       "source_sha256": "ac90573c6213aef0f30391b1a041d74d943fdffbb06c5cc9e2c79926b9309ddc",
-      "expected_text": "\n  \n    F\n    e\n  \n  (\n  \n    T\n  \n  )\n  =\n  ⟨\n  \n    Φ\n    K\n  \n  |\n  (\n  \n    \n      id\n    \n    K\n  \n  ⊗\n  \n    T\n  \n  )\n  (\n  \n    Φ\n    K\n  \n  )\n  |\n  \n    Φ\n    K\n  \n  ⟩\n  ,\n  \n    \n  \n  \n    ϵ\n    ⋄\n  \n  (\n  \n    T\n  \n  )\n  =\n  \n    1\n    2\n  \n  ∥\n  \n    T\n  \n  −\n  \n    \n      id\n    \n    K\n  \n  \n    ∥\n    ⋄\n  \n  .\n"
+      "expected_text": "\n  \n    F\n    e\n  \n  (\n  \n    T\n  \n  )\n  =\n  ⟨\n  \n    Φ\n    K\n  \n  |\n  (\n  \n    \n      id\n    \n    K\n  \n  ⊗\n  \n    T\n  \n  )\n  (\n  \n    Φ\n    K\n  \n  )\n  |\n  \n    Φ\n    K\n  \n  ⟩\n  ,\n  \n    \n  \n  \n    ϵ\n    ⋄\n  \n  (\n  \n    T\n  \n  )\n  =\n  \n    1\n    2\n  \n  ‖\n  \n    T\n  \n  −\n  \n    \n      id\n    \n    K\n  \n  \n    ‖\n    ⋄\n  \n  .\n"
     },
     {
       "path": "learning/bridge.md",
@@ -185,7 +185,7 @@
       "path": "science/alignment-spectrum.md",
       "index": 1,
       "source_sha256": "6d9325af6a33bb59738772ab94943b96f60a78af60cb81e0532018378a8e796d",
-      "expected_text": "\n  ∥\n  \n    J\n    \n      n\n      ,\n      k\n    \n  \n  \n    ∥\n    ∞\n  \n  ≤\n  \n    \n      C\n      d\n      k\n    \n    \n      \n        d\n        k\n      \n      \n        \n          (\n        \n        \n          n\n          k\n        \n        \n          )\n        \n      \n    \n  \n  ,\n  \n    \n  \n  \n    C\n    d\n  \n  =\n  \n    6\n    \n      (\n      1\n      −\n      1\n      \n        /\n      \n      d\n      \n        )\n        3\n      \n    \n  \n  ≤\n  48.\n"
+      "expected_text": "\n  ‖\n  \n    J\n    \n      n\n      ,\n      k\n    \n  \n  \n    ‖\n    ∞\n  \n  ≤\n  \n    \n      C\n      d\n      k\n    \n    \n      \n        d\n        k\n      \n      \n        \n          (\n        \n        \n          n\n          k\n        \n        \n          )\n        \n      \n    \n  \n  ,\n  \n    \n  \n  \n    C\n    d\n  \n  =\n  \n    6\n    \n      (\n      1\n      −\n      1\n      \n        /\n      \n      d\n      \n        )\n        3\n      \n    \n  \n  ≤\n  48.\n"
     },
     {
       "path": "science/alignment-spectrum.md",
@@ -341,7 +341,7 @@
       "path": "science/assistance-tradeoff.md",
       "index": 61,
       "source_sha256": "c7841a902e8b3d2495be7e454b12ac20d859e2cc14aea972476519350833f288",
-      "expected_text": "\n  \n    \n      E\n    \n    U\n  \n  [\n  Y\n  ⊗\n  \n    Y\n    †\n  \n  ]\n  =\n  \n    \n      ∥\n      X\n      \n        ∥\n        2\n        2\n      \n    \n    \n      \n        D\n        2\n      \n      −\n      1\n    \n  \n  (\n  \n    F\n    A\n  \n  −\n  I\n  \n    /\n  \n  D\n  )\n  .\n"
+      "expected_text": "\n  \n    \n      E\n    \n    U\n  \n  [\n  Y\n  ⊗\n  \n    Y\n    †\n  \n  ]\n  =\n  \n    \n      ‖\n      X\n      \n        ‖\n        2\n        2\n      \n    \n    \n      \n        D\n        2\n      \n      −\n      1\n    \n  \n  (\n  \n    F\n    A\n  \n  −\n  I\n  \n    /\n  \n  D\n  )\n  .\n"
     },
     {
       "path": "science/assistance-tradeoff.md",
@@ -353,13 +353,13 @@
       "path": "science/assistance-tradeoff.md",
       "index": 68,
       "source_sha256": "ad7f953350b0cab70c5c618841168d24fe13c9fd41a4bf5199df6d19645a0a5a",
-      "expected_text": "\n  \n    \n      E\n    \n    U\n  \n  ∥\n  \n    Z\n    k\n  \n  \n    ∥\n    2\n    2\n  \n  ≤\n  \n    \n      D\n      2\n    \n    \n      \n        D\n        2\n      \n      −\n      1\n    \n  \n  \n    1\n    \n      r\n      \n        m\n        k\n      \n    \n  \n  .\n"
+      "expected_text": "\n  \n    \n      E\n    \n    U\n  \n  ‖\n  \n    Z\n    k\n  \n  \n    ‖\n    2\n    2\n  \n  ≤\n  \n    \n      D\n      2\n    \n    \n      \n        D\n        2\n      \n      −\n      1\n    \n  \n  \n    1\n    \n      r\n      \n        m\n        k\n      \n    \n  \n  .\n"
     },
     {
       "path": "science/assistance-tradeoff.md",
       "index": 71,
       "source_sha256": "2395aec73bbedf309b2d29632c8a7bd55aa3b1dcc6e3e8306e5e5841535d8ef7",
-      "expected_text": "\n  \n    \n      E\n    \n    U\n  \n  ∥\n  \n    Z\n    k\n  \n  \n    ∥\n    1\n  \n  ≤\n  \n    \n      \n        D\n        2\n      \n      \n        \n          D\n          2\n        \n        −\n        1\n      \n    \n    \n      K\n      r\n    \n    \n      \n        (\n      \n      \n        n\n        k\n      \n      \n        )\n      \n    \n    \n      d\n      \n        2\n        k\n        −\n        n\n      \n    \n  \n  .\n"
+      "expected_text": "\n  \n    \n      E\n    \n    U\n  \n  ‖\n  \n    Z\n    k\n  \n  \n    ‖\n    1\n  \n  ≤\n  \n    \n      \n        D\n        2\n      \n      \n        \n          D\n          2\n        \n        −\n        1\n      \n    \n    \n      K\n      r\n    \n    \n      \n        (\n      \n      \n        n\n        k\n      \n      \n        )\n      \n    \n    \n      d\n      \n        2\n        k\n        −\n        n\n      \n    \n  \n  .\n"
     },
     {
       "path": "science/assistance-tradeoff.md",
@@ -377,7 +377,7 @@
       "path": "science/assistance-tradeoff.md",
       "index": 95,
       "source_sha256": "4ea8c397f5de9c518d641634296083dc2fd483eb7b0e5b1a77034fb9ad0fa123",
-      "expected_text": "\n  \n    K\n    \n      −\n      1\n    \n  \n  ∥\n  W\n  −\n  V\n  \n    ∥\n    2\n    2\n  \n  =\n  2\n  −\n  2\n  \n    \n      F\n      e\n    \n  \n  .\n"
+      "expected_text": "\n  \n    K\n    \n      −\n      1\n    \n  \n  ‖\n  W\n  −\n  V\n  \n    ‖\n    2\n    2\n  \n  =\n  2\n  −\n  2\n  \n    \n      F\n      e\n    \n  \n  .\n"
     },
     {
       "path": "science/assistance-tradeoff.md",
@@ -413,19 +413,19 @@
       "path": "science/assistance-tradeoff.md",
       "index": 135,
       "source_sha256": "173850df516b31083aaffe34dc1ae66a7e36b47d3a24d15d448cb597ae7ddfcb",
-      "expected_text": "\n  δ\n  =\n  D\n  (\n  ω\n  ∥\n  \n    τ\n    ℓ\n  \n  )\n  =\n  ℓ\n  a\n  −\n  S\n  (\n  ω\n  )\n  .\n"
+      "expected_text": "\n  δ\n  =\n  D\n  (\n  ω\n  ‖\n  \n    τ\n    ℓ\n  \n  )\n  =\n  ℓ\n  a\n  −\n  S\n  (\n  ω\n  )\n  .\n"
     },
     {
       "path": "science/assistance-tradeoff.md",
       "index": 143,
       "source_sha256": "bc07f213098d672e90be342295848876a6d1e6f417817a28981de19feb8b8260",
-      "expected_text": "\n  ∥\n  \n    σ\n    j\n  \n  \n    ∥\n    ∞\n  \n  ≤\n  \n    \n      C\n      d\n      j\n    \n    \n      \n        d\n        j\n      \n      \n        \n          (\n        \n        \n          ℓ\n          j\n        \n        \n          )\n        \n      \n    \n  \n  .\n"
+      "expected_text": "\n  ‖\n  \n    σ\n    j\n  \n  \n    ‖\n    ∞\n  \n  ≤\n  \n    \n      C\n      d\n      j\n    \n    \n      \n        d\n        j\n      \n      \n        \n          (\n        \n        \n          ℓ\n          j\n        \n        \n          )\n        \n      \n    \n  \n  .\n"
     },
     {
       "path": "science/assistance-tradeoff.md",
       "index": 146,
       "source_sha256": "96969dfb05c62aad2a05065a2e8ce1983cdcef259a8ddcf6731cf2737a6db3bd",
-      "expected_text": "\n  \n    \n      \n        S\n        (\n        \n          ξ\n          j\n        \n        )\n      \n      \n        \n        =\n        −\n        \n          Tr\n        \n        (\n        \n          ξ\n          j\n        \n        \n          log\n          2\n        \n        ⁡\n        \n          σ\n          j\n        \n        )\n        −\n        D\n        (\n        \n          ξ\n          j\n        \n        ∥\n        \n          σ\n          j\n        \n        )\n      \n    \n    \n      \n      \n        \n        ≥\n        \n          log\n          2\n        \n        ⁡\n        \n          \n            (\n          \n          \n            ℓ\n            j\n          \n          \n            )\n          \n        \n        +\n        j\n        (\n        a\n        −\n        \n          log\n          2\n        \n        ⁡\n        \n          C\n          d\n        \n        )\n        −\n        δ\n        .\n      \n    \n  \n"
+      "expected_text": "\n  \n    \n      \n        S\n        (\n        \n          ξ\n          j\n        \n        )\n      \n      \n        \n        =\n        −\n        \n          Tr\n        \n        (\n        \n          ξ\n          j\n        \n        \n          log\n          2\n        \n        ⁡\n        \n          σ\n          j\n        \n        )\n        −\n        D\n        (\n        \n          ξ\n          j\n        \n        ‖\n        \n          σ\n          j\n        \n        )\n      \n    \n    \n      \n      \n        \n        ≥\n        \n          log\n          2\n        \n        ⁡\n        \n          \n            (\n          \n          \n            ℓ\n            j\n          \n          \n            )\n          \n        \n        +\n        j\n        (\n        a\n        −\n        \n          log\n          2\n        \n        ⁡\n        \n          C\n          d\n        \n        )\n        −\n        δ\n        .\n      \n    \n  \n"
     },
     {
       "path": "science/assistance-tradeoff.md",
@@ -671,7 +671,7 @@
       "path": "science/model.md",
       "index": 37,
       "source_sha256": "a9566f812fff5ab5f360b05633f2971afd9bbc3ab0a7cd509d67c92106106f19",
-      "expected_text": "\n  \n    ϵ\n    ⋄\n  \n  (\n  \n    T\n  \n  )\n  =\n  \n    1\n    2\n  \n  ∥\n  \n    T\n  \n  −\n  \n    \n      id\n    \n    K\n  \n  \n    ∥\n    ⋄\n  \n  .\n"
+      "expected_text": "\n  \n    ϵ\n    ⋄\n  \n  (\n  \n    T\n  \n  )\n  =\n  \n    1\n    2\n  \n  ‖\n  \n    T\n  \n  −\n  \n    \n      id\n    \n    K\n  \n  \n    ‖\n    ⋄\n  \n  .\n"
     },
     {
       "path": "science/model.md",
