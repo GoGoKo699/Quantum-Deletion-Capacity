@@ -156,7 +156,7 @@ The transpose acts on the receiver's retained halves. Weyl averaging gives
 
 This is a statement about the average of the received states; no covariance of the deletion channel is required.
 
-For a codebook of $`M`$ words, let $`\Pi_{j,k}`$ be the support projector of its $`j`$th received state. Use the square-root measurement formed from these projectors, with the inverse defined on the support of their sum. Complete any unused measurement subspace to one fixed message label. The [Hayashi–Nagaoka inequality, Lemma 2](https://arxiv.org/abs/quant-ph/0206186), gives
+For a codebook of $`M`$ words, let $`\Pi_{j,k}`$ be the support projector of its $`\mathstrut j`$th received state. Use the square-root measurement formed from these projectors, with the inverse defined on the support of their sum. Complete any unused measurement subspace to one fixed message label. The [Hayashi–Nagaoka inequality, Lemma 2](https://arxiv.org/abs/quant-ph/0206186), gives
 
 ```math
 \overline e_k
