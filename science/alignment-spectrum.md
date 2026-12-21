@@ -57,7 +57,7 @@ V=
 \sum_{S,a}K_{S,a}\otimes|S,a\rangle_E.
 ```
 
-Let $`|\Phi_{d^n}\rangle`$ be a normalized maximally entangled state on $`R A`$, and set
+Let $`|\Phi_{d^n}\rangle`$ be a normalized maximally entangled state on $`\mathstrut R A`$, and set
 
 ```math
 J_{n,k}
@@ -187,11 +187,11 @@ Partition the unequal ranks $`\{i:x_i\ne y_i\}`$ into maximal consecutive runs. 
 I=\{x_{a-1}+1,\ldots,x_{b+1}-1\}
 ```
 
-contains exactly $`\ell`$ survivors of $`x`$ and some number $`s`$ of deleted positions of $`S`$. Consequently $`|I|=\ell+s`$. The $`\ell`$ corresponding survivors of $`y`$ also lie in $`I`$.
+contains exactly $`\ell`$ survivors of $`x`$ and some number $`s`$ of deleted positions of $`S`$. Consequently $`|I|=\ell+s`$. The $`\ell`$ corresponding survivors of $`y`$ also lie in $`\mathstrut I`$.
 
 The number $`s`$ is positive. If $`s=0`$, the interval would contain only the $`\ell`$ sites already occupied by $`x_a,\ldots,x_b`$. The strictly increasing $`y_a,\ldots,y_b`$ would then be forced to occupy exactly those sites, contradicting the definition of the run.
 
-The holes $`S\cap I`$ form a nonempty consecutive group in the ordered list of $`S`$. Intervals belonging to different runs are disjoint, because a matching survivor separates any two consecutive runs. Thus the runs select disjoint consecutive groups of holes; some holes can remain unused.
+The holes $`\mathstrut S\cap I`$ form a nonempty consecutive group in the ordered list of $`S`$. Intervals belonging to different runs are disjoint, because a matching survivor separates any two consecutive runs. Thus the runs select disjoint consecutive groups of holes; some holes can remain unused.
 
 Encode this group scheme by giving each of the $`k`$ holes one of three labels: unused, beginning a group, or continuing the preceding group. Every valid scheme has one such encoding, so there are at most $`3^k`$ schemes. Invalid label strings can be included when making an upper bound.
 

@@ -45,7 +45,7 @@ Take one deletion from four qubits. Compare the deletion patterns $`S=\{2\}`$ an
 | Delete position 2 | 1, 3, 4 |
 | Delete position 3 | 1, 2, 4 |
 
-Only the second output rank disagrees, so $`q(S,T)=1`$. In the Kraus Gram contraction, equality of the two ordered outputs ties the basis symbols at positions 2 and 3 together. The relative alignment factor is $`d^{-1}=1/2`$; with the full normalization, this Gram block is $`I_2/16`$. This is an overlap calculation in the channel representation; it does not assume that the receiver measures or knows the original basis string.
+Only the second output rank disagrees, so $`q(S,T)=1`$. In the Kraus Gram contraction, equality of the two ordered outputs ties the basis symbols at positions 2 and 3 together. The relative alignment factor is $`d^{-1}=1/2`$; with the full normalization, this Gram block is $`\mathstrut I_2/16`$. This is an overlap calculation in the channel representation; it does not assume that the receiver measures or knows the original basis string.
 
 For all four single-deletion patterns, the exact complementary state is
 

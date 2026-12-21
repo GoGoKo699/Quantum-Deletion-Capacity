@@ -63,7 +63,7 @@ For a given deletion count $`k`$, denote the [complementary channel](alignment-s
 s_k=\binom nk d^k,\qquad m_k=d^{n-k}
 ```
 
-respectively, using the explicit Kraus representation. Let $`\tau=I_D/D`$ and $`\tau_R=I_K/K`$. Send half a normalized Bell state of rank $`\mathstrut K`$, retaining reference $`\mathstrut R`$. Write $`\rho_{RE_k}(U)`$ for the reduced state after the fixed-count channel. We bound the trace norm of
+respectively, using the explicit Kraus representation. Let $`\mathstrut \tau=I_D/D`$ and $`\mathstrut \tau_R=I_K/K`$. Send half a normalized Bell state of rank $`\mathstrut K`$, retaining reference $`\mathstrut R`$. Write $`\rho_{RE_k}(U)`$ for the reduced state after the fixed-count channel. We bound the trace norm of
 
 ```math
 Z_k(U)=\rho_{RE_k}(U)-\tau_R\otimes\mathcal E_k(\tau).

@@ -26,7 +26,7 @@ Take $`n=4`$, $`k=1`$ and $`d=2`$. For the basis input $`|0011\rangle`$, deletin
 
 A computational-basis measurement therefore returns either string with probability one-half. Even this simple observation cannot identify the deleted position uniquely. The channel itself does not measure the input in this basis: deletion is a partial trace, and its action on coherent or entangled inputs must be kept.
 
-To examine that action, consider four shared Bell pairs. Send one half of each pair through the channel and retain the other four as a reference $`R`$. The resulting state on $`R`$ and the three survivors is the normalized Choi state $`J_{4,1}`$. It encodes the entire channel, although it is obtained from one particular input.
+To examine that action, consider four shared Bell pairs. Send one half of each pair through the channel and retain the other four as a reference $`\mathstrut R`$. The resulting state on $`\mathstrut R`$ and the three survivors is the normalized Choi state $`J_{4,1}`$. It encodes the entire channel, although it is obtained from one particular input.
 
 A convenient representation keeps a mathematical environment label $`(s,a)`$: the deleted position $`s\in\{1,2,3,4\}`$ and its basis bit $`a\in\{0,1\}`$. Define the raw partial-inner-product operators by
 
@@ -50,7 +50,7 @@ Now compare deleting position 2 with deleting position 3. Their ordered survivor
 (\sigma_E)_{2,3}=\frac{I_2}{16}.
 ```
 
-For a diagonal block, only the one deleted bit is fixed and three bits remain free. Its value is $`I_2/8`$. The **relative overlap factor is $`1/2`$**, while the **fully normalized off-diagonal block is $`I_2/16`$**. Confusing these two numbers would lose both the input-state normalization and the deletion-pattern probability.
+For a diagonal block, only the one deleted bit is fixed and three bits remain free. Its value is $`\mathstrut I_2/8`$. The **relative overlap factor is $`1/2`$**, while the **fully normalized off-diagonal block is $`\mathstrut I_2/16`$**. Confusing these two numbers would lose both the input-state normalization and the deletion-pattern probability.
 
 The same calculation specifies the entire eight-dimensional environment state:
 
@@ -61,13 +61,13 @@ The same calculation specifies the entire eight-dimensional environment state:
 
 Its four diagonal blocks each have trace $`1/4`$, so the whole state has trace one. Nearby deleted positions have larger off-diagonal blocks because they disagree at fewer survivor ranks. The basis vectors $`|s,a\rangle`$ are orthogonal; the state nevertheless has coherence between them. Replacing this state by a diagonal classical record would change the calculation.
 
-The states $`J_{4,1}`$ and $`\sigma_E`$ are the two reductions of a pure state across the split $`RB:E`$. Their nonzero eigenvalues therefore agree. This is the useful connection to the purification and Schmidt-decomposition tools in the anchor. For several deletions, a block can also permute the deleted-word coordinates. The general [alignment proof](../science/alignment-spectrum.md#2-the-exact-permutation-block-identity) keeps those permutations and bounds all overlaps together.
+The states $`J_{4,1}`$ and $`\sigma_E`$ are the two reductions of a pure state across the split $`\mathstrut RB:E`$. Their nonzero eigenvalues therefore agree. This is the useful connection to the purification and Schmidt-decomposition tools in the anchor. For several deletions, a block can also permute the deleted-word coordinates. The general [alignment proof](../science/alignment-spectrum.md#2-the-exact-permutation-block-identity) keeps those permutations and bounds all overlaps together.
 
 ## From a Choi state to a universal converse
 
 A converse must apply to every permitted encoder, including one that chooses a highly nonuniform input and uses a large entangled reference. Calculating an information quantity for the maximally mixed input alone does not accomplish that.
 
-For a state on $`RB`$, the coherent information is $`S(B)-S(RB)`$, whereas the mutual information is $`S(R)+S(B)-S(RB)`$; $`S`$ denotes von Neumann entropy. Chapter 21 of the anchor optimizes mutual information over channel inputs for the entanglement-assisted classical capacity of a memoryless channel. A value evaluated at $`J_{n,k}`$ is one input's value. Neither its coherent information nor its mutual information establishes that this input is optimal for deletion. In particular, the Weyl averaging used in the construction below does not prove covariance of the deletion channel.
+For a state on $`\mathstrut RB`$, the coherent information is $`S(B)-S(RB)`$, whereas the mutual information is $`S(R)+S(B)-S(RB)`$; $`S`$ denotes von Neumann entropy. Chapter 21 of the anchor optimizes mutual information over channel inputs for the entanglement-assisted classical capacity of a memoryless channel. A value evaluated at $`J_{n,k}`$ is one input's value. Neither its coherent information nor its mutual information establishes that this input is optimal for deletion. In particular, the Weyl averaging used in the construction below does not prove covariance of the deletion channel.
 
 The project obtains a universal statement from a different property of the same Choi state. The [spectral theorem](../science/alignment-spectrum.md#3-counting-all-alignments-from-one-pattern) proves
 
@@ -80,7 +80,7 @@ C_d=\frac{6}{(1-1/d)^3}\leq48.
 
 The norm is the largest eigenvalue. The proof first expresses every environment block through its alignment factor and then bounds the total contribution from all patterns relative to any fixed pattern. This uniform control is stronger than an average-overlap or purity calculation for the purpose needed here.
 
-Let $`\mathcal R_{n-k}`$ discard its input and output the maximally mixed state on the $`n-k`$ surviving carriers. Its normalized Choi state is $`I_{RB}/d^{2n-k}`$. An upper bound on every eigenvalue of $`J_{n,k}`$ therefore gives a completely positive order comparison. Combining it with the output-dimension bound yields
+Let $`\mathstrut \mathcal R_{n-k}`$ discard its input and output the maximally mixed state on the $`n-k`$ surviving carriers. Its normalized Choi state is $`I_{RB}/d^{2n-k}`$. An upper bound on every eigenvalue of $`J_{n,k}`$ therefore gives a completely positive order comparison. Combining it with the output-dimension bound yields
 
 ```math
 \mathcal N_{n,k}\leq_{\mathrm{CP}}\Lambda_{n,k}\mathcal R_{n-k},
@@ -147,7 +147,7 @@ F_e(\mathcal T)
 =\frac12\|\mathcal T-\mathrm{id}_K\|_\diamond.
 ```
 
-The fidelity is the squared overlap with the ideal maximally entangled output. The diamond distance tests every logical input together with a reference. For an arbitrary channel, $`1-F_e\leq\epsilon_\diamond`$; a small error on the single maximally entangled test should not silently be declared the same worst-input error.
+The fidelity is the squared overlap with the ideal maximally entangled output. The diamond distance tests every logical input together with a reference. For an arbitrary channel, $`\mathstrut 1-F_e\leq\epsilon_\diamond`$; a small error on the single maximally entangled test should not silently be declared the same worst-input error.
 
 For this teleportation construction, a complete classical decoder with actual average error $`\overline e`$ produces a mixture of Weyl errors. Correctly decoded labels give the identity; incorrect labels give nonidentity Weyls. Distinct Weyl errors send a maximally entangled input to orthogonal Bell states, so the [exact conversion](../science/coding-theorems.md#teleportation-for-achievability) gives
 

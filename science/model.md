@@ -115,9 +115,9 @@ R_n=\frac{\log_2 K}{n},
 
 measured in qubits of information per supplied $`d`$-level carrier. In particular, the noiseless rate is $`\log_2 d`$.
 
-Call a rate $`R`$ achievable if a sequence of codes for $`\mathcal N_{n,p}`$ satisfies $`\liminf_{n\to\infty}(\log_2K_n)/n\geq R`$ and $`\epsilon_\diamond(\mathcal T_n)\to0`$. Let $`Q_E^{\mathrm{del}}(p;d)`$ be the supremum of these rates. The subscript $`E`$ denotes unrestricted preshared entanglement. It does not grant a classical communication channel or access to the deletion environment.
+Call a rate $`\mathstrut R`$ achievable if a sequence of codes for $`\mathcal N_{n,p}`$ satisfies $`\liminf_{n\to\infty}(\log_2K_n)/n\geq R`$ and $`\epsilon_\diamond(\mathcal T_n)\to0`$. Let $`Q_E^{\mathrm{del}}(p;d)`$ be the supremum of these rates. The subscript $`\mathstrut E`$ denotes unrestricted preshared entanglement. It does not grant a classical communication channel or access to the deletion environment.
 
-We write $`Q_e(p;d)`$ for the same supremum under the initial entanglement budget, with lowercase $`e`$. The subscript in $`F_e`$ always denotes entanglement fidelity, independent of the chosen budget.
+We write $`Q_e(p;d)`$ for the same supremum under the initial entanglement budget, with lowercase $`e`$. The subscript in $`\mathstrut F_e`$ always denotes entanglement fidelity, independent of the chosen budget.
 
 Each code uses one length-$`n`$ input string and one final output string. The achievability proof does not concatenate independently decoded blocks with externally supplied boundaries. The converse covers arbitrary encoders within this one-transmission model, including encoders that use charged internal markers.
 
