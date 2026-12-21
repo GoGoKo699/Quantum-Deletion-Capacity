@@ -2,7 +2,7 @@
 
 We study quantum information sent through an ordered string of carriers when some carriers disappear and the receiver is told only the final length. The locations of the missing carriers are unavailable. The communication rate counts all carriers supplied to the channel, including any carriers used as markers or redundancy.
 
-The [coding theorems](coding-theorems.md) give finite-block error bounds and the resulting capacity bounds. Their converse uses the [alignment-spectrum estimate](alignment-spectrum.md). See [related work](../references/RELATED_WORK.md) for attribution and comparisons.
+The [assistance tradeoff](assistance-tradeoff.md) covers every initial budget. The [coding theorems](coding-theorems.md) also give finite-block error bounds at unlimited assistance. Their converse uses the [alignment-spectrum estimate](alignment-spectrum.md). See [related work](../references/RELATED_WORK.md) for attribution and comparisons.
 
 ## One transmitted string
 
@@ -53,7 +53,7 @@ The parameter $`p`$ specifies the channel for which the code is designed. We do 
 
 ## Entanglement-assisted quantum codes
 
-The sender and receiver may initially share an arbitrary finite-dimensional state $`\omega_{A_0B_0}`$, independent of the quantum message and its reference. Its dimension is unrestricted and may grow with $`n`$. Local operations and classical computation are unrestricted. The shared state need not be returned, and its consumption is not optimized.
+In the unrestricted model the sender and receiver may initially share an arbitrary finite-dimensional state $`\omega_{A_0B_0}`$, independent of the quantum message and its reference. Its dimension is unrestricted and may grow with $`n`$. Local operations and classical computation are unrestricted. The shared state need not be returned, and its consumption is not optimized.
 
 A code for a $`K`$-dimensional quantum message consists of a completely positive trace-preserving encoder
 
@@ -97,7 +97,13 @@ where $`\Phi_K=|\Phi_K\rangle\langle\Phi_K|`$. The conventions imply
 1-F_e(\mathcal T)\leq\epsilon_\diamond(\mathcal T).
 ```
 
-The achievability proof constructs a random-Weyl effective channel for which equality holds. Consequently, it supplies the diamond-norm criterion directly, without converting an average-input fidelity into a worst-input claim.
+The unrestricted teleportation construction gives a random-Weyl channel for which equality holds. The [budgeted construction](assistance-tradeoff.md#from-a-bell-pair-to-every-reference) converts a high Bell score into vanishing half-diamond error on a common subspace.
+
+## Initial entanglement budget
+
+For $`e\ge0`$, allow a pure shared state of Schmidt rank at most $`2^{ne}`$, or any mixture of such states (Schmidt number at most $`\lfloor2^{ne}\rfloor`$). The rank is charged at the start of communication. This permits local ancillary systems, shared randomness and arbitrary processing, without any side message channel. There is no return requirement or credit for leftover entanglement. An entropy bound alone would define a different resource.
+
+The code below the rate bound uses at most $`\lfloor ne\rfloor`$ standard Bell pairs, so the same asymptotic law holds if the only initial assistance allowed is that many Bell pairs. At $`e=0`$ shared randomness does not change the capacity. The converse even covers separable mixtures, and the direct code uses a fixed encoder and decoder with no shared randomness.
 
 ## Rate and capacity
 
@@ -110,6 +116,8 @@ R_n=\frac{\log_2 K}{n},
 measured in qubits of information per supplied $`d`$-level carrier. In particular, the noiseless rate is $`\log_2 d`$.
 
 Call a rate $`R`$ achievable if a sequence of codes for $`\mathcal N_{n,p}`$ satisfies $`\liminf_{n\to\infty}(\log_2K_n)/n\geq R`$ and $`\epsilon_\diamond(\mathcal T_n)\to0`$. Let $`Q_E^{\mathrm{del}}(p;d)`$ be the supremum of these rates. The subscript $`E`$ denotes unrestricted preshared entanglement. It does not grant a classical communication channel or access to the deletion environment.
+
+We write $`Q_e(p;d)`$ for the same supremum under the initial entanglement budget, with lowercase $`e`$. The subscript in $`F_e`$ always denotes entanglement fidelity, independent of the chosen budget.
 
 Each code uses one length-$`n`$ input string and one final output string. The achievability proof does not concatenate independently decoded blocks with externally supplied boundaries. The converse covers arbitrary encoders within this one-transmission model, including encoders that use charged internal markers.
 
@@ -130,8 +138,8 @@ These classical codes are auxiliary communication protocols, not free side infor
 ## Resource and scope boundaries
 
 - The charged communication resource is the number $`n`$ of supplied carriers. Lost carriers, markers, and redundancy all count.
-- Preshared entanglement is available without a rate restriction, but the constructions state the amount they use. They make no optimal entanglement-consumption claim.
+- Initial entanglement is charged by log Schmidt rank in the budgeted result. The unrestricted finite-block theorem accounts for the pairs used by its particular construction.
 - Encoders and decoders may act collectively. The existence proof does not establish an efficient decoder, a practical gate count, or a finite-memory implementation.
 - The noise acts only by tracing out selected carriers. Additional local noise, insertions, substitutions, timing leakage, and interactive feedback define different channels.
-- The capacity result determines the leading small-deletion penalty and an explicit all-$`p`$ sandwich. It does not determine the exact capacity at a general positive $`p`$ or the unassisted quantum capacity.
+- The small-deletion result determines the leading penalty at every assistance budget. Exact capacities at general positive deletion probabilities remain open.
 

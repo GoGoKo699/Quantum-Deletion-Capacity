@@ -7,6 +7,7 @@ import platform
 
 import numpy as np
 
+from assistance import run as run_assistance
 from direct_kraus_blocks import run as run_direct
 from independent_contraction import run as run_independent
 
@@ -40,6 +41,7 @@ def main():
     reference = json.loads(reference_path.read_text(encoding="utf-8"))
     tolerance = reference["tolerances"]
     results = {
+        "assistance": run_assistance(tolerance["structural_absolute"]),
         "direct_kraus_blocks": run_direct(tolerance["structural_absolute"]),
         "independent_contraction": run_independent(tolerance["structural_absolute"]),
     }

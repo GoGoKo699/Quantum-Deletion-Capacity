@@ -1,6 +1,6 @@
 # Related work and attribution
 
-This account distinguishes standard communication tools, prior quantum deletion results, and the uniform spectral estimate used in the [coding theorem](../science/coding-theorems.md). The compared operational model has fixed carrier dimension, one transmitted string, hidden deletion positions, observable final length, and unlimited preshared entanglement. Its leading small-deletion rate does not resolve the general exact adversarial deletion-code problem.
+This account distinguishes standard communication tools, prior quantum deletion results, and the uniform spectral estimate used in the [coding theorem](../science/coding-theorems.md). The compared operational model has fixed carrier dimension, one transmitted string, hidden deletion positions, observable final length, and an explicit initial entanglement budget ranging from zero to unlimited. Its leading small-deletion rate does not resolve the general exact adversarial deletion-code problem.
 
 ## Standard coding ingredients
 
@@ -12,11 +12,21 @@ Lemma 2 is the operator inequality used for the square-root measurement. With pa
 
 This is a foundational source for entanglement-assisted capacity and its relation to quantum communication. The flagged erasure benchmark follows from this framework. The present deletion proof does not obtain one-string achievability by repeatedly using an independently framed block channel. It supplies direct finite-block coding and writes out the teleportation and dense-coding conversions, including their error metrics and entanglement charges.
 
+## Assistance and decoupling
+
+**Hsieh and Wilde, [Trading classical communication, quantum communication, and entanglement in quantum Shannon theory](https://arxiv.org/abs/0901.3038).** The father protocol and tradeoff framework already relate quantum rates, coherent information and consumed entanglement. Repeating a fixed string channel would reveal one length per repetition. The [budgeted proof](../science/assistance-tradeoff.md) works with one transmission and gives the extra counts to the receiver only in its converse.
+
+**Klesse, [Approximate quantum error correction, random codes, and quantum channel capacity](https://arxiv.org/abs/quant-ph/0701102), Eqs. (28) and (30).** The unassisted random-subspace estimate already gives the relevant achievability scale on each fixed-count channel. Its Kraus count is at most $`\binom nk d^k`$ and the output on the maximally mixed input has squared Hilbert–Schmidt norm $`d^{k-n}`$. That estimate alone gives no arbitrary-input converse.
+
+**Dupuis, Berta, Wullschleger and Renner, [One-shot decoupling](https://arxiv.org/abs/1012.6044), Theorem 3.3.** The Haar second moment and decoupling method are standard. The [direct calculation](../science/assistance-tradeoff.md#a-second-moment-with-the-rank-charged) exhibits the ratio of logical dimension to shared rank, selects one encoder across random output lengths, and restricts it once to achieve worst-case reference-stable error. The [finite check](../verification/README.md#initial-entanglement-and-deletion-coding) uses the Clifford two-design property discussed by Gross, Audenaert and Eisert in [Evenly distributed unitaries](https://arxiv.org/abs/quant-ph/0611002).
+
+**Cubitt, Ruskai and Smith, [The structure of degradable quantum channels](https://arxiv.org/abs/0802.1360), Eqs. (19)–(22).** A flagged identity branch with weight at least one-half supplies a degrading map for the whole flagged mixture. Group the positive deletion counts into the other branch and pad its output if needed. The [block-count argument](../science/assistance-tradeoff.md#block-counts-only-for-the-upper-bound) uses this fact at a length proportional to the reciprocal deletion probability. At that length, the alignment spectrum controls how much input entropy deficiency can reduce the environment entropy. The intact branch cancels that allowance and the count flags cost at most a linear remainder per carrier. No degradability assumption is made on the original long string.
+
 ## Classical small-deletion capacity
 
 **Kanoria and Montanari, “On the deletion channel with small deletion probability,” ISIT 2010, 1002–1006.** [Primary preprint, arXiv:0912.5176v3](https://arxiv.org/abs/0912.5176v3), [author-hosted paper](https://web.stanford.edu/~montanar/RESEARCH/FILEPAP/del_arxiv.pdf).
 
-The classical binary deletion channel already has a nonanalytic capacity loss with leading coefficient one in front of $`p\log_2(1/p)`$. A logarithmic synchronization penalty is therefore an established phenomenon. This project determines the coefficient one-half for entanglement-assisted quantum transmission and supplies a converse that permits arbitrary quantum encodings. It does not transfer a classical converse by restricting quantum inputs to basis states.
+The classical binary deletion channel already has a nonanalytic capacity loss with leading coefficient one in front of $`p\log_2(1/p)`$. A logarithmic synchronization penalty is therefore an established phenomenon. The quantum coefficient is also one without assistance and decreases to one-half as the budget grows. The proof permits arbitrary quantum encodings. It does not transfer a classical converse by restricting quantum inputs to basis states.
 
 ## Quantum synchronization constructions
 
@@ -40,7 +50,7 @@ The inspected recovery theorem fixes the diary size and considers a sparse-survi
 
 **Hagiwara, “Introduction to Quantum Deletion Error-Correcting Codes,” IEICE Transactions on Fundamentals E108-A, 363–375 (2025).** [Primary review](https://globals.ieice.org/en_transactions/fundamentals/10.1587/transfun.2024TAI0001/_f), [DOI](https://doi.org/10.1587/transfun.2024TAI0001).
 
-Section 5.3 and Problem 21 discuss the limited general bounds available for quantum deletion codes. This supplies context, not a certificate that no later relevant theorem exists. The current result addresses stochastic transmission with entanglement assistance, rather than the exact optimum of adversarial deletion codes.
+Section 5.3 and Problem 21 discuss the limited general bounds available for quantum deletion codes. This supplies context, not a certificate that no later relevant theorem exists. The current result addresses stochastic transmission at fixed local dimension.
 
 **Bulled and Ouyang, “The equivalence of quantum deletion and insertion errors on permutation-invariant codes” (2026).** [Primary preprint](https://arxiv.org/abs/2602.08780), [journal article](https://doi.org/10.1038/s41534-026-01371-3).
 
@@ -49,6 +59,8 @@ Its equivalences concern permutation-invariant codes. That restriction and corre
 ## Relation to full positional scrambling
 
 [Quantum-Permutation-Noise-Limits](https://github.com/GoGoKo699/Quantum-Permutation-Noise-Limits/blob/1ae12780408c9b120a90a6dd55b1ea1fe74d62cd/science/model.md) studies full positional twirling followed by local noise, including erasure. That twirl discards relative order, whereas ordered deletion retains it. The noisy two-way-assisted model in that account also starts without preshared ebits. Missing positional information is a common physical issue, but the channel and assistance model are different. A capacity ceiling for the fully twirled channel does not establish the extensive ordered-deletion rate considered here.
+
+[Diffusive-Quantum-Storage](https://github.com/GoGoKo699/Diffusive-Quantum-Storage/tree/f6feda65d8ffc4a6e5c3ebcbd73698a74102e6ce) studies a register with unobserved exchanges of neighboring carriers. Those permutations preserve the number of carriers and can change relative order. Ordered deletion has the opposite combination of properties.
 
 ## Contribution after attribution
 
@@ -59,4 +71,4 @@ The contribution is the uniform bound
 \le\frac{C_d^k}{d^k\binom nk},
 ```
 
-its arbitrary-encoder completely-positive-order converse, and a one-string construction with a matching leading synchronization cost. The overlap geometry, square-root measurement inequality, and entanglement-assisted communication conversions are inherited ingredients. The scientific distinction is the resulting fixed-dimensional capacity law with an explicit operational model and finite-error bounds. This source comparison is bounded; it is not an exhaustive priority certificate.
+its arbitrary-encoder completely-positive-order converse, and a one-string construction with a matching leading synchronization cost. The overlap geometry, square-root measurement inequality, and entanglement-assisted communication conversions are inherited ingredients. For a bounded initial rank, the additional result is a uniform small-deletion capacity curve. Its converse uses both the scale of the count information and the input-dependent environment entropy. Its direct code controls every input on one common subspace. This source comparison is bounded; it is not an exhaustive priority certificate.

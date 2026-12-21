@@ -4,7 +4,7 @@ Losing a carrier and losing its position are different physical changes. An eras
 
 ## The positional-uncertainty term
 
-For exactly $`k`$ uniformly chosen deletions, the number of possible patterns is $`\binom nk`$. Let $`K^*_{n,k,\epsilon}`$ be the largest achievable logical dimension at half-diamond error at most $`\epsilon`$. For fixed $`d`$, fixed $`0\lt \epsilon\lt 1`$, and $`1\le k=o(n)`$, the [finite-block bounds](coding-theorems.md) give the optimal number of logical qubits as
+With unlimited assistance and exactly $`k`$ uniformly chosen deletions, the number of possible patterns is $`\binom nk`$. Let $`K^*_{n,k,\epsilon}`$ be the largest achievable logical dimension at half-diamond error at most $`\epsilon`$. For fixed $`d`$, fixed $`0\lt \epsilon\lt 1`$, and $`1\le k=o(n)`$, the [finite-block bounds](coding-theorems.md) give the optimal number of logical qubits as
 
 ```math
 \log_2K^*_{n,k,\epsilon}
@@ -97,8 +97,14 @@ bits, up to the stated error and linear-in-$`k`$ terms. A $`K`$-dimensional quan
 
 The factor of two is a standard entanglement-assisted communication relation. The deletion-specific work is establishing the classical message bound with arbitrary encoders and matching it on the same unframed channel. The [coding proof](coding-theorems.md) also shows that the teleportation construction meets the half-diamond error criterion exactly at its actual classical decoding error.
 
+## The value of a shared pair
+
+The teleportation construction uses $`n`$ maximally entangled pairs of dimension $`d`$ and one of dimension $`K`$, costing $`n\log_2d+\log_2K`$ ebits. That cost belongs to this particular construction. For independent deletions, a [direct quantum code](assistance-tradeoff.md) needs much less to reach the same leading rate.
+
+Take qubits and measure the assistance rate in units of the pattern entropy $`h=h_2(p)`$. The leading rate loss without assistance is $`h`$. A budget of $`h/4`$ per carrier cuts that loss to $`3h/4`$. At $`h/2`$ per carrier it is $`h/2`$, the unlimited leading loss. These comparisons have additive error $`O(p)`$ after taking the long-code limit. Only differences larger than that error are resolved.
+
+The two constraints have a physical origin. In the direct construction, entanglement helps isolate the reference from the environment. It also occupies dimensions in the encoder. Increasing the budget stops improving the leading rate once the second constraint binds. The converse shows that arbitrary strategies cannot improve this leading behavior.
+
 ## Resources and remaining questions
 
-The exhibited quantum construction shares $`n`$ maximally entangled pairs of dimension $`d`$ and one pair of dimension $`K`$. Their total entanglement entropy is $`n\log_2d+\log_2K`$ ebits. This cost is stated so that the rate is not mistaken for an unassisted protocol; it is not optimized. The receiver may perform a collective measurement of arbitrary complexity.
-
-The theorem determines a leading small-deletion law. Improving the explicit constant could tighten finite-block estimates, but would not determine the sharp linear coefficient by itself. Exact capacity at fixed nonzero $`p`$, limited entanglement, unassisted transmission, efficient decoding, and additional timing or feedback resources require separate arguments.
+The limited-budget proof allows any collective decoder. Designing efficient encoding and recovery circuits, determining the linear term and exact capacities at general positive deletion probabilities, and analyzing additional timing or feedback resources remain separate questions. The uniform rate law concerns vanishing error. The fixed-error single-deletion result above assumes unrestricted assistance.

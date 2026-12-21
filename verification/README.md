@@ -1,6 +1,6 @@
 # Verification
 
-These deterministic checks verify finite instances of the Kraus Gram identity and its scalar spectral reduction in [Alignment geometry and the Choi spectrum](../science/alignment-spectrum.md). They use two separate direct constructions of deletion Kraus operators. Neither construction uses the graph decomposition to produce its matrices.
+These deterministic checks verify finite instances of the Kraus Gram identity and its scalar spectral reduction in [Alignment geometry and the Choi spectrum](../science/alignment-spectrum.md). They also test ingredients of the [assistance tradeoff](../science/assistance-tradeoff.md). The alignment checks use two separate direct constructions of deletion Kraus operators. Neither construction uses the graph decomposition to produce its matrices.
 
 ## Run
 
@@ -39,6 +39,15 @@ For every case, it checks that the normalized Gram matrix has trace one, that ev
 
 The same script preserves five scalar row-sum enumerations for qubits: $`(n,k)=(4,1),(6,2),(8,3),(10,4),(14,3)`$. It records each exact enumerated maximum, one maximizing survivor set, and the analytic upper bound $`48^k`$. The displayed survivor positions use zero-based indexing. These finite rows are consistency checks of the stated kernel and bound.
 
+### Initial entanglement and deletion coding
+
+`assistance.py` checks four ingredients of the budget-dependent proof.
+
+- It enumerates all 11,520 two-qubit Clifford unitaries modulo global phase. This [unitary two-design](../references/RELATED_WORK.md#assistance-and-decoupling) gives the Haar second moment exactly before numerical rounding. For message dimension two, shared rank one or two, and all three deletion counts, all 24 diagonal and off-diagonal input matrix-unit tests compare to the swap formula **including** its subtracted term.
+- For three deletion probabilities it tests the degrading map on all 16 matrix units of the two-qubit input. The boundary where the no-deletion probability is one-half is included.
+- For five inputs at each probability it checks the complementary entropy bound and the sign of the averaged input deficit. It uses the actual peak environment eigenvalues, giving a sharper check than the loose general constant at this size.
+- For 60 combinations of dimension, probability and assistance, it checks the entropy of the hidden pattern given its count, the geometric entropy bound and the two rate constraints at and around their intersection.
+
 ## Tolerances and reference values
 
 Structural checks use absolute tolerance $`10^{-12}`$; the independent block checks set relative tolerance to zero. `expected-results.json` retains the previously observed numerical values. The runner compares floating-point reference values with absolute and relative tolerances both equal to $`10^{-12}`$. Integers, case lists, and maximizing survivor indices must agree exactly. The two construction scripts preserve their separate implementations.
@@ -47,7 +56,7 @@ The reference values include the independent six-qubit result: zero failed block
 
 ## Scope
 
-The checks address normalization, deleted-coordinate permutations, small-instance spectra, and the listed finite row sums. The proof of the uniform row bound, the channel comparison, and the small-deletion capacity law is analytical. These scripts do not prove those asymptotic statements, establish an optimal value of $`C_d`$, construct an efficient decoder, or measure communication performance. No randomized coding simulation is included.
+The checks address normalization, deleted-coordinate permutations, small-instance spectra, the listed finite row sums and the finite coding identities above. The proof of the uniform row bound, the channel comparison, and the small-deletion capacity law is analytical. These scripts do not prove those asymptotic statements, establish an optimal value of $`C_d`$, construct an efficient decoder, or measure communication performance. The exact design average tests a moment. It does not simulate a decoder or establish asymptotic convergence.
 
 ## Hosted mathematical display
 

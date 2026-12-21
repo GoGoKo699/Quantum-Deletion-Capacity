@@ -1,6 +1,6 @@
 # From entanglement-assisted communication to ordered deletion
 
-The question is how much information is lost when a missing quantum carrier also loses its position label. Preshared entanglement helps communication, but it does not remove that uncertainty. This bridge connects the [selected Wilde source](anchor.md) to the result: at small deletion probability, hidden positions cost an additional $`\tfrac12p\log_2(1/p)`$ qubits per supplied carrier, to leading order.
+How much information is lost when a missing quantum carrier also loses its position label? The answer depends on the number of Bell pairs shared before transmission. Starting from [Wilde's communication protocols](anchor.md), we first derive the unlimited-assistance benchmark and then [count the pairs](#what-a-limited-budget-buys). At small deletion probability, sufficient assistance halves the leading loss.
 
 The [milestone map](milestones.md) separates the prerequisite framework from the deletion-specific argument. Exact statements and proofs are in the [scientific account](../science/README.md).
 
@@ -10,7 +10,7 @@ Imagine sending a train of $`n`$ quantum carriers, each with $`d`$ distinguishab
 
 The sender may encode a logical quantum message jointly across the entire train. The receiver may combine all survivors with its share of an initially entangled state. The target is to recover the message even when it was entangled with an inaccessible reference. Correctly recovering a measured basis label would be a weaker task: a quantum code must also preserve superpositions and correlations with that reference.
 
-The communication budget is the supplied length $`n`$, including lost carriers, markers and redundancy. The local dimension $`d`$ is fixed. Shared entanglement has no rate restriction, but there is no additional classical message channel, arrival-time information, feedback during transmission or supplied internal frame boundary. The [model](../science/model.md) makes these distinctions explicit.
+The communication budget is the supplied length $`n`$, including lost carriers, markers and redundancy. The local dimension $`d`$ is fixed. For the first calculation shared entanglement has no rate restriction. There is no additional classical message channel, arrival-time information, feedback during transmission or supplied internal frame boundary. The [model](../science/model.md) makes these distinctions explicit.
 
 There are two noise laws. In the fixed-count channel $`\mathcal N_{n,k}`$, exactly $`k`$ uniformly chosen positions disappear. In $`\mathcal N_{n,p}`$, each position disappears independently with probability $`p`$. The latter is a mixture of the fixed-count channels, with weights $`\binom nkp^k(1-p)^{n-k}`$. Different output lengths are distinguishable, so the receiver can use a decoder appropriate to the observed deletion count. This gives no labels for the particular missing positions.
 
@@ -210,10 +210,28 @@ The order of limits matters: first take long codes at each fixed $`p`$ with erro
 
 Revealing every missing position gives the erasure benchmark $`(1-p)\log_2d`$. Hiding those positions therefore costs an additional $`\tfrac12p\log_2(1/p)+O_d(p)`$. The bounds establish a leading coefficient, while the coefficient of the term linear in $`p`$ and the exact capacity at a general positive $`p`$ remain unresolved.
 
+## What a limited budget buys
+
+The teleportation code pays for a large entangled state even if deletions are very rare. Could a much smaller supply of shared pairs recover the leading rate? Consider the same train of qubits with deletion probability $`p`$. Set $`h=h_2(p)`$. Approximately $`nh`$ bits would specify a typical deletion pattern. The [budget theorem](../science/assistance-tradeoff.md#capacity-bounds) says that about $`nh/2`$ shared Bell pairs already suffice for the leading unlimited rate. Neither party is given that pattern.
+
+**Two uses of dimension.** Encode the message and the sender's halves of the pairs in one isometry. If the message has dimension $`K`$ and the shared state has rank $`r`$, they occupy $`Kr`$ dimensions. For qubits this cannot exceed $`2^n`$. But when testing what the environment has learned, the receiver's halves are traced out. The sender's halves then look maximally mixed and their purity is $`1/r`$. This is the origin of the ratio $`K/r`$ in the [second moment](../science/assistance-tradeoff.md#a-second-moment-with-the-rank-charged).
+
+Let $`u`$ be the actual log rank per supplied qubit. Up to arbitrarily small rate slack, the two conditions on the direct code's rate are
+
+```math
+R\le 1-u,\qquad R\le1-2p-h+u.
+```
+
+As $`u`$ increases, the second bound rises and the first falls. They meet at $`u=p+h/2`$. At budget $`h/4`$, for example, the second constraint gives a loss of $`3h/4+2p`$. Other encoding methods could change a linear term. The converse shows that they cannot improve the coefficient of $`h`$.
+
+**Why intact blocks matter.** Wilde's coherent information compares what the receiver and environment retain. To bound this difference for any code, first give the receiver extra information. Reveal the number of survivors in each block of $`\lfloor1/(2p)\rfloor`$ carriers. An entire block arrives intact at least half the time. On those clean outputs the receiver can simulate the environment for all damaged cases with the appropriate probabilities. This is the [degrading map](../science/assistance-tradeoff.md#block-counts-only-for-the-upper-bound) that lets us analyze one block even when the actual input connects all the blocks.
+
+A nonuniform input might reduce the information leaked on damaged blocks. Relative entropy bounds that possible benefit by the input's entropy deficit from the maximally mixed state. On clean blocks the receiver loses exactly this deficit. Clean blocks are at least as likely as damaged ones, so these two effects cannot give an overall increase in the upper bound. The count information costs only a bounded number of bits per block, hence $`O(p)`$ per carrier. The direct code uses only the total length.
+
 ## What the result does and does not explain
 
 The decoder need not recover the deletion set as a separate classical output. The count of possible patterns enters through support size in the construction and through the overlap spectrum in the converse. Their coherent overlaps contribute at most a factor $`C_d^k`$ to the bound; its logarithm changes a term proportional to $`k`$, while $`\log_2\binom nk`$ determines the leading synchronization penalty.
 
 The general communication conversions and packing tools come from established quantum information theory. The order-preserving overlap graph is credited to the prior ordered Hayden–Preskill analysis in [related work](../references/RELATED_WORK.md#ordered-haydenpreskill-recovery). Retaining the deleted-symbol words and controlling every alignment row provide the additional uniform spectral estimate used for this capacity problem. The [specialist proof](../science/alignment-spectrum.md) contains that combinatorial step.
 
-The operational conclusion concerns unrestricted preshared entanglement, fixed carrier dimension and a collective decoder for one ordered string. It does not determine the unassisted capacity, an optimal entanglement budget, an efficient decoding algorithm or a feedback-assisted rate. The [verification package](../verification/README.md) checks finite Kraus contractions and normalizations; the general result rests on the analytic counting, packing and converse arguments.
+The budgeted result concerns fixed carrier dimension and a collective decoder for one ordered string. The exact linear correction, efficient decoding and feedback-assisted rates remain open. The [verification package](../verification/README.md) checks finite Kraus contractions, coding moments and entropy inequalities. The general limits rely on the proofs.
