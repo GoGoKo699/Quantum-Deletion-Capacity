@@ -183,6 +183,13 @@
         "spectral_norm": 0.07390772826905823,
         "maximum_row_sum": 0.08437499999999999
       }
+    },
+    "assistance": {
+      "clifford_unitaries": 11520,
+      "matrix_element_moments": 24,
+      "degraded_matrix_units": 48,
+      "entropy_deficit_checks": 15,
+      "budget_checks": 60
     }
   }
 }

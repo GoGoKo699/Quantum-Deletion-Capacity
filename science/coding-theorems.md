@@ -51,7 +51,7 @@ In particular, for a prescribed $`0\lt \epsilon\lt 1`$, the integer
 ```math
 K_{\mathrm{ach}}
 =\left\lfloor
-\sqrt{1+\frac{\epsilon}{4a_{n,k}}}
+\sqrt{1+\epsilon/(4a_{n,k})}
 \right\rfloor
 ```
 
@@ -101,12 +101,12 @@ For every integer $`K\geq1`$, a single codebook and a decoder conditioned only o
 \leq\min\{1,\tau_T+4(K^2-1)\beta_T\}.
 ```
 
-When $`\tau_T\lt \epsilon\lt 1`$ and $`\beta_T>0`$, a valid integer choice is
+When $`\mathstrut \tau_T\lt \epsilon\lt 1`$ and $`\beta_T>0`$, a valid integer choice is
 
 ```math
 K_{\mathrm{ach}}
 =\left\lfloor
-\sqrt{1+\frac{\epsilon-\tau_T}{4\beta_T}}
+\sqrt{1+(\epsilon-\tau_T)/(4\beta_T)}
 \right\rfloor.
 ```
 
@@ -132,7 +132,7 @@ J_{n,k}
 =(\mathrm{id}_{D_A}\otimes\mathcal N_{n,k})(\Phi_{D_A}).
 ```
 
-The receiver's marginal is $`I_B/D_B`$. There are $`c_{n,k}d^k`$ partial-inner-product Kraus operators, so
+The receiver's marginal is $`\mathstrut I_B/D_B`$. There are $`c_{n,k}d^k`$ partial-inner-product Kraus operators, so
 
 ```math
 \mathrm{rank}J_{n,k}\leq c_{n,k}d^k.
@@ -156,7 +156,7 @@ The transpose acts on the receiver's retained halves. Weyl averaging gives
 
 This is a statement about the average of the received states; no covariance of the deletion channel is required.
 
-For a codebook of $`M`$ words, let $`\Pi_{j,k}`$ be the support projector of its $`j`$th received state. Use the square-root measurement formed from these projectors, with the inverse defined on the support of their sum. Complete any unused measurement subspace to one fixed message label. The [Hayashi–Nagaoka inequality, Lemma 2](https://arxiv.org/abs/quant-ph/0206186), gives
+For a codebook of $`M`$ words, let $`\Pi_{j,k}`$ be the support projector of its $`\mathstrut j`$th received state. Use the square-root measurement formed from these projectors, with the inverse defined on the support of their sum. Complete any unused measurement subspace to one fixed message label. The [Hayashi–Nagaoka inequality, Lemma 2](https://arxiv.org/abs/quant-ph/0206186), gives
 
 ```math
 \overline e_k
@@ -165,7 +165,7 @@ For a codebook of $`M`$ words, let $`\Pi_{j,k}`$ be the support projector of its
 \mathrm{Tr}(\rho_{i,k}\Pi_{j,k}).
 ```
 
-The self-error term vanishes because $`\Pi_{i,k}`$ contains the support of $`\rho_{i,k}`$. For $`i\ne j`$, the two codewords are independent. Averaging $`\rho_{i,k}`$ while holding $`\Pi_{j,k}`$ fixed gives
+The self-error term vanishes because $`\Pi_{i,k}`$ contains the support of $`\rho_{i,k}`$. For $`\mathstrut i\ne j`$, the two codewords are independent. Averaging $`\rho_{i,k}`$ while holding $`\Pi_{j,k}`$ fixed gives
 
 ```math
 \mathbb E\mathrm{Tr}(\rho_{i,k}\Pi_{j,k})
@@ -230,7 +230,7 @@ This equality holds for arbitrary $`\mathstrut \mathcal T`$ and does not assume 
 
 ## Arbitrary-encoder converse by CP domination
 
-Let $`\mathcal R_{n-k}`$ be the completely depolarizing replacer,
+Let $`\mathstrut \mathcal R_{n-k}`$ be the completely depolarizing replacer,
 
 ```math
 \mathcal R_{n-k}(X)
@@ -244,7 +244,7 @@ The alignment-spectrum bound is
 \leq\frac{C_d^k}{d^k c_{n,k}}.
 ```
 
-The normalized Choi matrix of $`\mathcal R_{n-k}`$ is $`I_{RB}/(D_AD_B)`$. Thus the Choi criterion for complete positivity gives
+The normalized Choi matrix of $`\mathstrut \mathcal R_{n-k}`$ is $`I_{RB}/(D_AD_B)`$. Thus the Choi criterion for complete positivity gives
 
 ```math
 \mathcal N_{n,k}
@@ -262,7 +262,7 @@ The output-dimension version is also valid:
 
 Indeed, for every positive $`X_{RB}`$,
 $`X_{RB}\leq D_B\mathrm{Tr}_B(X_{RB})\otimes I_B`$.
-One proof first pinches in a basis of $`B`$, paying $`D_B`$, and then bounds each diagonal block by their sum. Applying this inequality to $`J_{n,k}`$, whose $`R`$ marginal is $`I_R/D_A`$, proves the stated output-dimension coefficient. Combining the two inequalities yields
+One proof first pinches in a basis of $`B`$, paying $`D_B`$, and then bounds each diagonal block by their sum. Applying this inequality to $`J_{n,k}`$, whose $`\mathstrut R`$ marginal is $`\mathstrut I_R/D_A`$, proves the stated output-dimension coefficient. Combining the two inequalities yields
 
 ```math
 \mathcal N_{n,k}
@@ -321,7 +321,7 @@ Fix $`0\lt p\lt 1`$, and define the classical-rate function
 f_d(x)=2(1-x)\log_2d-h_2(x).
 ```
 
-Suppose a desired quantum rate $`R`$ satisfies $`0\leq2R\lt f_d(p)`$. Choose a fixed $`\eta>0`$ and $`\delta>0`$ such that
+Suppose a desired quantum rate $`\mathstrut R`$ satisfies $`0\leq2R\lt f_d(p)`$. Choose a fixed $`\eta>0`$ and $`\delta>0`$ such that
 
 ```math
 \inf_{|x-p|\leq\eta}f_d(x)>2R+\delta,
@@ -374,7 +374,7 @@ implies
 \Lambda_{n,k}\leq(n+1)2^{ng_d(k/n)}.
 ```
 
-Consider any sequence with $`\liminf_n n^{-1}\log_2K_n>g_d(p)/2`$. Choose a rate $`R`$ strictly between these quantities. Continuity permits fixed $`\eta,\delta>0`$ such that
+Consider any sequence with $`\liminf_n n^{-1}\log_2K_n>g_d(p)/2`$. Choose a rate $`\mathstrut R`$ strictly between these quantities. Continuity permits fixed $`\eta,\delta>0`$ such that
 
 ```math
 \sup_{|x-p|\leq\eta}g_d(x)\lt 2R-\delta.

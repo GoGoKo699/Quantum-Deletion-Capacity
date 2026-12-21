@@ -112,13 +112,13 @@ The map covers the central scientific story. Exact constants, boundary cases, an
 
 **Central question:** What does entanglement assistance allow before any carrier is transmitted?
 
-**Understanding target:** Describe an arbitrary preshared state independent of the message and reference, followed by local encoding. Explain why local trace-preserving operations leave the receiver's initial marginal independent of the message, and why preshared entanglement supplies no message-bearing classical channel by itself.
+**Understanding target:** Describe an arbitrary preshared state independent of the message and reference, followed by local encoding. Compare an unrestricted state with a mixture of states of bounded Schmidt rank, and count the pairs needed to supply a maximally entangled state of rank a power of two. Explain why local trace-preserving operations leave the receiver's initial marginal independent of the message, and why preshared entanglement supplies no message-bearing classical channel by itself.
 
 **Dependencies and story role:** [M03](#m03)–[M04](#m04). This fixes the assistance model before comparing communication rates.
 
 **Conceptual connection:** No signalling is the operational reason a replacer channel will later erase the advantage of every possible encoder.
 
-**Source pointers:** Wilde, §21.3 and §22.1; [entanglement-assisted quantum codes](../science/model.md#entanglement-assisted-quantum-codes); [auxiliary classical codes](../science/model.md#auxiliary-classical-codes).
+**Source pointers:** Wilde, §§3.8, 21.3 and 22.1, [initial entanglement budget](../science/model.md#initial-entanglement-budget), [entanglement-assisted quantum codes](../science/model.md#entanglement-assisted-quantum-codes); [auxiliary classical codes](../science/model.md#auxiliary-classical-codes).
 
 <a id="m08"></a>
 
@@ -192,7 +192,7 @@ The map covers the central scientific story. Exact constants, boundary cases, an
 
 **Central question:** What exactly is being optimized when this project speaks of deletion capacity?
 
-**Understanding target:** Assemble fixed carrier dimension, one message-independent input length, ordered survivors, observable final length, unlimited preshared entanglement, arbitrary collective operations, and vanishing half-diamond error into one code sequence. State the rate in logical qubits per supplied carrier using a lower limit of the block rates.
+**Understanding target:** Assemble fixed carrier dimension, one message-independent input length, ordered survivors, observable final length, an initial log Schmidt rank budget or unlimited assistance, arbitrary collective operations and vanishing half-diamond error into one code sequence. State the rate in logical qubits per supplied carrier using a lower limit of the block rates.
 
 **Dependencies and story role:** [M01](#m01)–[M11](#m11). This integrates the foundations into the precise task studied throughout the narrative phase.
 
@@ -416,7 +416,7 @@ The map covers the central scientific story. Exact constants, boundary cases, an
 
 **Phase:** Narrative/innovation.
 
-**Central question:** How much additional logical dimension is lost when a sparse number of deletion locations is hidden?
+**Central question:** With unlimited assistance, how much additional logical dimension is lost when a sparse number of deletion locations is hidden?
 
 **Understanding target:** Interpret the optimal log dimension as the surviving-carrier term minus half the logarithm of the binomial pattern count, up to the stated linear-in-deletions remainder. Understand the half-logarithmic block-length loss for one deletion. Keep the fixed carrier dimension, fixed target error strictly between zero and one, and sparse deletion-count regime $`1\le k=o(n)`$ attached to this statement.
 
@@ -428,64 +428,64 @@ The map covers the central scientific story. Exact constants, boundary cases, an
 
 <a id="m27"></a>
 
-### M27 — One codebook across fluctuating output lengths
+### M27 — From count branches to the unlimited rate
 
 **Phase:** Narrative/innovation.
 
-**Central question:** How does fixed-count achievability become a code for independent deletions?
+**Central question:** How can one codebook handle fluctuating lengths, and where does the strong converse apply?
 
-**Understanding target:** Explain why averaging over codebooks and count branches produces one deterministic codebook shared across the observed lengths, with a decoder selected by final length. Separate the atypical-count error from the packing error and state the order of limits: fix deletion probability and a strict rate gap, choose a suitable window, then let the string length grow.
+**Understanding target:** Use concentration to separate rare counts from the likely window. Explain why averaging gives one encoder and a decoder family indexed by final length. Derive the leading half-entropy loss with unlimited assistance. Place the strong converse strictly above the explicit unrestricted upper bound.
 
-**Dependencies and story role:** [M11](#m11)–[M13](#m13), [M24](#m24)–[M25](#m25). The construction reaches the physical independent-deletion channel without introducing free framing.
+**Dependencies and story role:** [M11](#m11)–[M13](#m13), [M22](#m22), [M24](#m24)–[M26](#m26). This determines the rate against which limited assistance is compared.
 
-**Conceptual connection:** Observable total length permits branch-dependent decoding while a common encoding preserves the one-string communication model.
+**Conceptual connection:** The receiver can exploit the total count without assuming externally labelled subblocks.
 
-**Source pointers:** [independent-deletion statement](../science/coding-theorems.md#independent-deletion-statement); [achievability and the order of limits](../science/coding-theorems.md#achievability-and-the-order-of-limits); Wilde, §21.3 for comparison with standard asymptotic coding.
+**Source pointers:** Wilde, §§14.7 and 21.3, [capacity sandwich](../science/coding-theorems.md#capacity-sandwich), [strong converse](../science/coding-theorems.md#strong-converse-above-the-explicit-upper-bound).
 
 <a id="m28"></a>
 
-### M28 — Where the proved strong converse begins
+### M28 — Making each shared pair count
 
 **Phase:** Narrative/innovation.
 
-**Central question:** Above which rates does every allowed quantum code fail asymptotically?
+**Central question:** How does the rank of the entangled pair change the code and the recovery guarantee?
 
-**Understanding target:** Combine the branchwise arbitrary-encoder converse with a typical window to show entanglement fidelity tends to zero, and half-diamond error to one, for rates strictly above the explicit upper bound. Distinguish that proved threshold from the still-unknown exact capacity and preserve the strict inequality on rate.
+**Understanding target:** Explain how tracing out the receiver's share introduces an inverse-rank factor in the squared decoupling error. Compare this benefit with the dimension occupied by the message and the sender's share. Follow one encoding through length-dependent recovery and one common subspace restriction to vanishing half-diamond error.
 
-**Dependencies and story role:** [M09](#m09), [M11](#m11), [M21](#m21)–[M22](#m22), [M25](#m25), [M27](#m27). The finite-block universality becomes a global asymptotic impossibility statement.
+**Dependencies and story role:** [M03](#m03)–[M07](#m07), [M09](#m09), [M27](#m27). The direct quantum code supplies achievable rates down to zero shared pairs.
 
-**Conceptual connection:** A strong converse is a claim about the limiting error of every code; its threshold must be tied to the bound actually established.
+**Conceptual connection:** A code that hides the message from the environment allows the receiver to recover quantum correlations. Restricting the decoded channel to a large subspace protects every reference.
 
-**Source pointers:** [strong converse above the explicit upper bound](../science/coding-theorems.md#strong-converse-above-the-explicit-upper-bound); [rate and capacity](../science/model.md#rate-and-capacity).
+**Source pointers:** Wilde, §§5.1–5.2, 9.2–9.5 and 22.5, [one encoder](../science/assistance-tradeoff.md#one-encoder-for-every-likely-length), [Bell to worst-case error](../science/assistance-tradeoff.md#from-a-bell-pair-to-every-reference).
 
 <a id="m29"></a>
 
-### M29 — The all-probability sandwich and the small-deletion law
+### M29 — Counting blocks in the converse
 
 **Phase:** Narrative/innovation.
 
-**Central question:** Which asymptotic feature is determined even though the exact capacity remains unknown?
+**Central question:** Why can an arbitrary encoder with little shared entanglement gain only a limited rate?
 
-**Understanding target:** Read the lower bound clipped at zero and the upper bound clipped by the position-labelled erasure benchmark. Explain why their gap is at most linear in deletion probability for fixed carrier dimension, so the leading positional cost has coefficient one-half multiplying the small-deletion binary-entropy term. Take the small-probability limit after defining capacity at each fixed probability.
+**Understanding target:** Charge the receiver's initial support in the coherent-information inequality. Explain why the clean block output can simulate the environment, why this controls inputs entangled across blocks and how a nonuniform input's entropy deficit cancels. Estimate the entropy of a count with mean at most one-half.
 
-**Dependencies and story role:** [M08](#m08), [M11](#m11)–[M12](#m12), [M20](#m20), [M27](#m27)–[M28](#m28). The construction and converse combine into the main capacity conclusion.
+**Dependencies and story role:** [M05](#m05)–[M07](#m07), [M11](#m11), [M20](#m20), [M27](#m27). The spectral estimate now bounds a budget-dependent rate through the entropy of the lost systems.
 
-**Conceptual connection:** Matching a nonanalytic leading term can settle the dominant physical cost without determining the full capacity curve or its linear correction.
+**Conceptual connection:** Extra information can simplify an upper bound. Its rate must be small enough to preserve the leading loss from hidden positions.
 
-**Source pointers:** [capacity sandwich](../science/coding-theorems.md#capacity-sandwich); [leading synchronization penalty](../science/coding-theorems.md#leading-synchronization-penalty); [from one block to independent deletion](../science/interpretation.md#from-one-block-to-independent-deletion).
+**Source pointers:** Wilde, §§11.5–11.10 and 13.5, [budget converse](../science/assistance-tradeoff.md#a-converse-that-charges-the-initial-state), [intact blocks](bridge.md#what-a-limited-budget-buys).
 
 <a id="m30"></a>
 
-### M30 — The complete mechanism, its contribution, and its limits
+### M30 — The synchronization cost across all budgets
 
 **Phase:** Narrative/innovation.
 
-**Central question:** What does the full argument establish about the physical cost of hidden positions?
+**Central question:** How many shared pairs suffice to recover the leading rate with unlimited assistance?
 
-**Understanding target:** Connect ordered pattern overlaps, the uniform Choi bound, the arbitrary-encoder converse, and one-string packing to the half-entropy quantum penalty. Separate the inherited overlap geometry, packing inequality, and unit protocols from the added uniform spectral estimate and its transmission consequence. Keep unlimited, explicitly charged but unoptimized entanglement, unrestricted decoding, the fixed-error corollary, and the proved strong-converse threshold visible when discussing implications.
+**Understanding target:** Combine both upper bounds with the direct code. Explain how the leading loss moves from the pattern entropy to half that entropy, and why a shrinking budget can suffice. First let block length grow at fixed deletion probability and assistance, then take the small-probability limit. Distinguish the remaining linear uncertainty, the unrestricted fixed-error result and the scope of each converse.
 
-**Dependencies and story role:** [M12](#m12)–[M29](#m29). This integrates the narrative into the complete scientific conclusion and its remaining questions.
+**Dependencies and story role:** [M12](#m12)–[M29](#m29). This joins the alignment mechanism, communication resources and error criterion into the capacity law.
 
-**Conceptual connection:** Relative order preserves an extensive communication rate, while unobserved positions impose a measurable additional cost; exact positive-probability capacity, the sharp linear term, limited entanglement, and efficient decoding remain separate problems.
+**Conceptual connection:** Losing positions has an information cost even when every available carrier is used jointly. The comparison measures this cost on one unframed channel across all budgets.
 
-**Source pointers:** [interpretation and remaining questions](../science/interpretation.md); [contribution after attribution](../references/RELATED_WORK.md#contribution-after-attribution); [what the result does and does not explain](bridge.md#what-the-result-does-and-does-not-explain); [source and result boundaries](anchor.md#source-and-result-boundaries).
+**Source pointers:** Wilde, §§25.1–25.2, [capacity bounds](../science/assistance-tradeoff.md#capacity-bounds), [resource interpretation](../science/interpretation.md#the-value-of-a-shared-pair), [contribution after attribution](../references/RELATED_WORK.md#contribution-after-attribution).

@@ -2,7 +2,7 @@
 
 The central question is how much quantum communication is lost when missing carriers also hide their original positions. This route connects entanglement-assisted communication to the alignment geometry that determines the leading cost of that uncertainty.
 
-The selected educational anchor is **Mark M. Wilde, _Quantum Information Theory_, second edition (2017)**, using the pinned author manuscript [_From Classical to Quantum Shannon Theory_, arXiv:1106.1445v8, 14 July 2019](https://arxiv.org/abs/1106.1445v8). Its unit protocols, packing argument, and entanglement-assisted communication chapters supply the background. The project's own science files supply the ordered-deletion spectrum and the direct coding argument for one transmitted string.
+The selected educational anchor is **Mark M. Wilde, _Quantum Information Theory_, second edition (2017)**, using the pinned author manuscript [_From Classical to Quantum Shannon Theory_, arXiv:1106.1445v8, 14 July 2019](https://arxiv.org/abs/1106.1445v8). Its unit protocols, entropy inequalities, packing argument and communication tradeoffs supply the background. The project's own science files supply the ordered-deletion spectrum and the direct coding argument for one transmitted string.
 
 ## Reading routes
 
@@ -26,20 +26,20 @@ The map contains exactly **M01–M30**, allocated as **12 background/preliminari
 | [M07–M12](milestones.md#m07) | Entanglement, communication conversions, errors, and packing assemble into one precise capacity problem. |
 | [M13–M20](milestones.md#m13) | A local overlap between two deletion patterns becomes an operator-norm bound uniform in block length and deletion count. |
 | [M21–M26](milestones.md#m21) | That bound and a one-string construction determine finite-block transmission limits, including the fixed-error sparse-deletion law. |
-| [M27–M30](milestones.md#m27) | Length fluctuations, asymptotic limits, and attribution assemble the capacity conclusion and its physical scope. |
+| [M27–M30](milestones.md#m27) | Start with the unrestricted rate, then compare the quantum code and block-count upper bound at every budget. |
 
 Each phase moves from local objects to a global synthesis. The milestones describe the project's core scientific story; specialist calculations remain in the linked proofs.
 
 ## The result and the model travel together
 
-For qubits, the leading small-deletion law is
+For qubits write $`h=h_2(p)`$, the uncertainty in bits about whether one qubit disappears. With $`e`$ shared Bell pairs per input qubit and vanishing half-diamond error, the [capacity law](../science/assistance-tradeoff.md) reads
 
 ```math
-Q_E^{\mathrm{del}}(p;2)
-=1-\frac p2\log_2\frac1p+O(p),
-\qquad p\downarrow0.
+Q_e(p;2)=1-\max\{h-e,h/2\}+O(p).
 ```
 
-Here $`p`$ is the independent deletion probability per carrier. A code sends one string whose supplied length is fixed independently of the message. The receiver obtains the survivors in order and their final length. Every marker is charged as an input carrier; deleted-position flags, internal frame boundaries, arrival-time labels, feedback, and a message-bearing classical side channel are absent. Preshared entanglement is unlimited, the encoder and decoder may act collectively, and the error criterion is stable under adjoining an arbitrary reference. The construction states its entanglement consumption explicitly and makes no efficient-decoding claim. These conventions are fixed in the [operational model](../science/model.md).
+First take long codes at fixed $`p,e`$, then examine small $`p`$. The uniform remainder allows the budget to vary with $`p`$. At zero assistance the leading loss is $`h`$. At half a shared Bell pair per bit of pattern entropy, the leading loss is $`h/2`$, the unlimited-assistance value.
 
-The finite-block sparse-deletion statement has a **fixed target error strictly between zero and one**. The capacity statement first takes long-code limits at each fixed deletion probability, then examines small deletion probability. The [strong converse](../science/coding-theorems.md#strong-converse-above-the-explicit-upper-bound) applies to rates strictly above the explicit upper bound; the exact capacity at a general positive deletion probability remains undetermined. The [coding theorems](../science/coding-theorems.md) retain the exact error constants, integer rounding, and clipped all-probability bounds.
+The receiver obtains all survivors in order and their final length. Every marker is charged. The [operational model](../science/model.md) excludes timing labels, internal boundaries, feedback and message-bearing side channels. The converse temporarily grants extra counts to upper-bound this task. The code never uses those counts.
+
+The [finite-block result](../science/coding-theorems.md) for a sparse deletion count assumes unlimited assistance and fixed target error strictly between zero and one. Its strong converse for independent deletions applies above the explicit unrestricted upper bound. The budget-dependent converse addresses vanishing error. Exact capacity at general positive deletion probabilities remains open.

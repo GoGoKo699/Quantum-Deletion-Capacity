@@ -1,6 +1,6 @@
 # From entanglement-assisted communication to ordered deletion
 
-The question is how much information is lost when a missing quantum carrier also loses its position label. Preshared entanglement helps communication, but it does not remove that uncertainty. This bridge connects the [selected Wilde source](anchor.md) to the result: at small deletion probability, hidden positions cost an additional $`\tfrac12p\log_2(1/p)`$ qubits per supplied carrier, to leading order.
+How much information is lost when a missing quantum carrier also loses its position label? The answer depends on the number of Bell pairs shared before transmission. Starting from [Wilde's communication protocols](anchor.md), we first derive the unlimited-assistance benchmark and then [count the pairs](#what-a-limited-budget-buys). At small deletion probability, sufficient assistance halves the leading loss.
 
 The [milestone map](milestones.md) separates the prerequisite framework from the deletion-specific argument. Exact statements and proofs are in the [scientific account](../science/README.md).
 
@@ -10,7 +10,7 @@ Imagine sending a train of $`n`$ quantum carriers, each with $`d`$ distinguishab
 
 The sender may encode a logical quantum message jointly across the entire train. The receiver may combine all survivors with its share of an initially entangled state. The target is to recover the message even when it was entangled with an inaccessible reference. Correctly recovering a measured basis label would be a weaker task: a quantum code must also preserve superpositions and correlations with that reference.
 
-The communication budget is the supplied length $`n`$, including lost carriers, markers and redundancy. The local dimension $`d`$ is fixed. Shared entanglement has no rate restriction, but there is no additional classical message channel, arrival-time information, feedback during transmission or supplied internal frame boundary. The [model](../science/model.md) makes these distinctions explicit.
+The communication budget is the supplied length $`n`$, including lost carriers, markers and redundancy. The local dimension $`d`$ is fixed. For the first calculation shared entanglement has no rate restriction. There is no additional classical message channel, arrival-time information, feedback during transmission or supplied internal frame boundary. The [model](../science/model.md) makes these distinctions explicit.
 
 There are two noise laws. In the fixed-count channel $`\mathcal N_{n,k}`$, exactly $`k`$ uniformly chosen positions disappear. In $`\mathcal N_{n,p}`$, each position disappears independently with probability $`p`$. The latter is a mixture of the fixed-count channels, with weights $`\binom nkp^k(1-p)^{n-k}`$. Different output lengths are distinguishable, so the receiver can use a decoder appropriate to the observed deletion count. This gives no labels for the particular missing positions.
 
@@ -26,7 +26,7 @@ Take $`n=4`$, $`k=1`$ and $`d=2`$. For the basis input $`|0011\rangle`$, deletin
 
 A computational-basis measurement therefore returns either string with probability one-half. Even this simple observation cannot identify the deleted position uniquely. The channel itself does not measure the input in this basis: deletion is a partial trace, and its action on coherent or entangled inputs must be kept.
 
-To examine that action, consider four shared Bell pairs. Send one half of each pair through the channel and retain the other four as a reference $`R`$. The resulting state on $`R`$ and the three survivors is the normalized Choi state $`J_{4,1}`$. It encodes the entire channel, although it is obtained from one particular input.
+To examine that action, consider four shared Bell pairs. Send one half of each pair through the channel and retain the other four as a reference $`\mathstrut R`$. The resulting state on $`\mathstrut R`$ and the three survivors is the normalized Choi state $`J_{4,1}`$. It encodes the entire channel, although it is obtained from one particular input.
 
 A convenient representation keeps a mathematical environment label $`(s,a)`$: the deleted position $`s\in\{1,2,3,4\}`$ and its basis bit $`a\in\{0,1\}`$. Define the raw partial-inner-product operators by
 
@@ -50,7 +50,7 @@ Now compare deleting position 2 with deleting position 3. Their ordered survivor
 (\sigma_E)_{2,3}=\frac{I_2}{16}.
 ```
 
-For a diagonal block, only the one deleted bit is fixed and three bits remain free. Its value is $`I_2/8`$. The **relative overlap factor is $`1/2`$**, while the **fully normalized off-diagonal block is $`I_2/16`$**. Confusing these two numbers would lose both the input-state normalization and the deletion-pattern probability.
+For a diagonal block, only the one deleted bit is fixed and three bits remain free. Its value is $`\mathstrut I_2/8`$. The **relative overlap factor is $`1/2`$**, while the **fully normalized off-diagonal block is $`\mathstrut I_2/16`$**. Confusing these two numbers would lose both the input-state normalization and the deletion-pattern probability.
 
 The same calculation specifies the entire eight-dimensional environment state:
 
@@ -61,13 +61,13 @@ The same calculation specifies the entire eight-dimensional environment state:
 
 Its four diagonal blocks each have trace $`1/4`$, so the whole state has trace one. Nearby deleted positions have larger off-diagonal blocks because they disagree at fewer survivor ranks. The basis vectors $`|s,a\rangle`$ are orthogonal; the state nevertheless has coherence between them. Replacing this state by a diagonal classical record would change the calculation.
 
-The states $`J_{4,1}`$ and $`\sigma_E`$ are the two reductions of a pure state across the split $`RB:E`$. Their nonzero eigenvalues therefore agree. This is the useful connection to the purification and Schmidt-decomposition tools in the anchor. For several deletions, a block can also permute the deleted-word coordinates. The general [alignment proof](../science/alignment-spectrum.md#2-the-exact-permutation-block-identity) keeps those permutations and bounds all overlaps together.
+The states $`J_{4,1}`$ and $`\sigma_E`$ are the two reductions of a pure state across the split $`\mathstrut RB:E`$. Their nonzero eigenvalues therefore agree. This is the useful connection to the purification and Schmidt-decomposition tools in the anchor. For several deletions, a block can also permute the deleted-word coordinates. The general [alignment proof](../science/alignment-spectrum.md#2-the-exact-permutation-block-identity) keeps those permutations and bounds all overlaps together.
 
 ## From a Choi state to a universal converse
 
 A converse must apply to every permitted encoder, including one that chooses a highly nonuniform input and uses a large entangled reference. Calculating an information quantity for the maximally mixed input alone does not accomplish that.
 
-For a state on $`RB`$, the coherent information is $`S(B)-S(RB)`$, whereas the mutual information is $`S(R)+S(B)-S(RB)`$; $`S`$ denotes von Neumann entropy. Chapter 21 of the anchor optimizes mutual information over channel inputs for the entanglement-assisted classical capacity of a memoryless channel. A value evaluated at $`J_{n,k}`$ is one input's value. Neither its coherent information nor its mutual information establishes that this input is optimal for deletion. In particular, the Weyl averaging used in the construction below does not prove covariance of the deletion channel.
+For a state on $`\mathstrut RB`$, the coherent information is $`S(B)-S(RB)`$, whereas the mutual information is $`S(R)+S(B)-S(RB)`$; $`S`$ denotes von Neumann entropy. Chapter 21 of the anchor optimizes mutual information over channel inputs for the entanglement-assisted classical capacity of a memoryless channel. A value evaluated at $`J_{n,k}`$ is one input's value. Neither its coherent information nor its mutual information establishes that this input is optimal for deletion. In particular, the Weyl averaging used in the construction below does not prove covariance of the deletion channel.
 
 The project obtains a universal statement from a different property of the same Choi state. The [spectral theorem](../science/alignment-spectrum.md#3-counting-all-alignments-from-one-pattern) proves
 
@@ -80,7 +80,7 @@ C_d=\frac{6}{(1-1/d)^3}\leq48.
 
 The norm is the largest eigenvalue. The proof first expresses every environment block through its alignment factor and then bounds the total contribution from all patterns relative to any fixed pattern. This uniform control is stronger than an average-overlap or purity calculation for the purpose needed here.
 
-Let $`\mathcal R_{n-k}`$ discard its input and output the maximally mixed state on the $`n-k`$ surviving carriers. Its normalized Choi state is $`I_{RB}/d^{2n-k}`$. An upper bound on every eigenvalue of $`J_{n,k}`$ therefore gives a completely positive order comparison. Combining it with the output-dimension bound yields
+Let $`\mathstrut \mathcal R_{n-k}`$ discard its input and output the maximally mixed state on the $`n-k`$ surviving carriers. Its normalized Choi state is $`I_{RB}/d^{2n-k}`$. An upper bound on every eigenvalue of $`J_{n,k}`$ therefore gives a completely positive order comparison. Combining it with the output-dimension bound yields
 
 ```math
 \mathcal N_{n,k}\leq_{\mathrm{CP}}\Lambda_{n,k}\mathcal R_{n-k},
@@ -147,7 +147,7 @@ F_e(\mathcal T)
 =\frac12\|\mathcal T-\mathrm{id}_K\|_\diamond.
 ```
 
-The fidelity is the squared overlap with the ideal maximally entangled output. The diamond distance tests every logical input together with a reference. For an arbitrary channel, $`1-F_e\leq\epsilon_\diamond`$; a small error on the single maximally entangled test should not silently be declared the same worst-input error.
+The fidelity is the squared overlap with the ideal maximally entangled output. The diamond distance tests every logical input together with a reference. For an arbitrary channel, $`\mathstrut 1-F_e\leq\epsilon_\diamond`$; a small error on the single maximally entangled test should not silently be declared the same worst-input error.
 
 For this teleportation construction, a complete classical decoder with actual average error $`\overline e`$ produces a mixture of Weyl errors. Correctly decoded labels give the identity; incorrect labels give nonidentity Weyls. Distinct Weyl errors send a maximally entangled input to orthogonal Bell states, so the [exact conversion](../science/coding-theorems.md#teleportation-for-achievability) gives
 
@@ -210,10 +210,28 @@ The order of limits matters: first take long codes at each fixed $`p`$ with erro
 
 Revealing every missing position gives the erasure benchmark $`(1-p)\log_2d`$. Hiding those positions therefore costs an additional $`\tfrac12p\log_2(1/p)+O_d(p)`$. The bounds establish a leading coefficient, while the coefficient of the term linear in $`p`$ and the exact capacity at a general positive $`p`$ remain unresolved.
 
+## What a limited budget buys
+
+The teleportation code pays for a large entangled state even if deletions are very rare. Could a much smaller supply of shared pairs recover the leading rate? Consider the same train of qubits with deletion probability $`p`$. Set $`h=h_2(p)`$. Approximately $`nh`$ bits would specify a typical deletion pattern. The [budget theorem](../science/assistance-tradeoff.md#capacity-bounds) says that about $`nh/2`$ shared Bell pairs already suffice for the leading unlimited rate. Neither party is given that pattern.
+
+**Two uses of dimension.** Encode the message and the sender's halves of the pairs in one isometry. If the message has dimension $`K`$ and the shared state has rank $`r`$, they occupy $`Kr`$ dimensions. For qubits this cannot exceed $`2^n`$. But when testing what the environment has learned, the receiver's halves are traced out. The sender's halves then look maximally mixed and their purity is $`1/r`$. This is the origin of the ratio $`K/r`$ in the [second moment](../science/assistance-tradeoff.md#a-second-moment-with-the-rank-charged).
+
+Let $`u`$ be the actual log rank per supplied qubit. Up to arbitrarily small rate slack, the two conditions on the direct code's rate are
+
+```math
+R\le 1-u,\qquad R\le1-2p-h+u.
+```
+
+As $`u`$ increases, the second bound rises and the first falls. They meet at $`u=p+h/2`$. At budget $`h/4`$, for example, the second constraint gives a loss of $`3h/4+2p`$. Other encoding methods could change a linear term. The converse shows that they cannot improve the coefficient of $`h`$.
+
+**Why intact blocks matter.** Wilde's coherent information compares what the receiver and environment retain. To bound this difference for any code, first give the receiver extra information. Reveal the number of survivors in each block of $`\lfloor1/(2p)\rfloor`$ carriers. An entire block arrives intact at least half the time. On those clean outputs the receiver can simulate the environment for all damaged cases with the appropriate probabilities. This is the [degrading map](../science/assistance-tradeoff.md#block-counts-only-for-the-upper-bound) that lets us analyze one block even when the actual input connects all the blocks.
+
+A nonuniform input might reduce the information leaked on damaged blocks. Relative entropy bounds that possible benefit by the input's entropy deficit from the maximally mixed state. On clean blocks the receiver loses exactly this deficit. Clean blocks are at least as likely as damaged ones, so these two effects cannot give an overall increase in the upper bound. The count information costs only a bounded number of bits per block, hence $`O(p)`$ per carrier. The direct code uses only the total length.
+
 ## What the result does and does not explain
 
 The decoder need not recover the deletion set as a separate classical output. The count of possible patterns enters through support size in the construction and through the overlap spectrum in the converse. Their coherent overlaps contribute at most a factor $`C_d^k`$ to the bound; its logarithm changes a term proportional to $`k`$, while $`\log_2\binom nk`$ determines the leading synchronization penalty.
 
 The general communication conversions and packing tools come from established quantum information theory. The order-preserving overlap graph is credited to the prior ordered Hayden–Preskill analysis in [related work](../references/RELATED_WORK.md#ordered-haydenpreskill-recovery). Retaining the deleted-symbol words and controlling every alignment row provide the additional uniform spectral estimate used for this capacity problem. The [specialist proof](../science/alignment-spectrum.md) contains that combinatorial step.
 
-The operational conclusion concerns unrestricted preshared entanglement, fixed carrier dimension and a collective decoder for one ordered string. It does not determine the unassisted capacity, an optimal entanglement budget, an efficient decoding algorithm or a feedback-assisted rate. The [verification package](../verification/README.md) checks finite Kraus contractions and normalizations; the general result rests on the analytic counting, packing and converse arguments.
+The budgeted result concerns fixed carrier dimension and a collective decoder for one ordered string. The exact linear correction, efficient decoding and feedback-assisted rates remain open. The [verification package](../verification/README.md) checks finite Kraus contractions, coding moments and entropy inequalities. The general limits rely on the proofs.

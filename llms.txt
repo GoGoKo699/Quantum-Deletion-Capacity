@@ -1,13 +1,14 @@
 # Quantum Deletion Capacity
 
-This repository studies the entanglement-assisted capacity of ordered quantum deletion with hidden deleted positions and observable final length. All input carriers are charged. Preshared entanglement is unlimited; feedback, timing labels, free internal boundaries and a free classical message channel are absent.
+This repository studies the capacity of ordered quantum deletion with hidden deleted positions and observable final length. All input carriers are charged. Assistance ranges from zero to unlimited. The limited model charges the initial log Schmidt rank. There is no feedback, timing information, free internal boundary or classical side channel.
 
 ## Read by question
 
 - Scientific overview: README.md
 - Definitions, assistance and half-diamond error: science/model.md
 - Exact Kraus Gram blocks, scalar spectrum and mismatch-run bound: science/alignment-spectrum.md
-- Finite-block coding, integer dimensions, iid limits and strong-converse scope: science/coding-theorems.md
+- Limited assistance, unassisted capacity, decoupling, expurgation and block-count converse: science/assistance-tradeoff.md
+- Unlimited-assistance finite-block coding, integer dimensions, iid limits and strong-converse scope: science/coding-theorems.md
 - Physical interpretation and four-carrier example: science/interpretation.md
 - Proof dependencies: science/README.md
 - Prior results and precise attribution: references/RELATED_WORK.md
@@ -18,7 +19,7 @@ This repository studies the entanglement-assisted capacity of ordered quantum de
 
 - Story: README.md -> learning/bridge.md -> science/interpretation.md. Follow the missing-position question, the four-carrier example and the operational meaning of the rate penalty.
 - Study: learning/README.md -> learning/anchor.md -> learning/milestones.md. The single educational anchor is Mark M. Wilde's Quantum Information Theory, with the source version and sections specified in anchor.md. The common map contains M01-M30 in background/preliminaries and narrative/innovation phases.
-- Theorem: science/model.md -> science/alignment-spectrum.md -> science/coding-theorems.md. Keep normalized Choi operators, half-diamond error, squared-overlap entanglement fidelity and the arbitrary-encoder CP-order argument aligned.
+- Theorem: science/model.md -> science/alignment-spectrum.md -> science/coding-theorems.md -> science/assistance-tradeoff.md. Keep normalized Choi operators, half-diamond error, squared-overlap entanglement fidelity and the arbitrary-encoder CP-order argument aligned.
 - Reproduction: verification/README.md -> verification/run_all.py and verification/expected-results.json. Hosted mathematics has a separate source-to-rendered comparison described in verification/hosted/references/hosted-rendering.md; a numerical test or renderer pass is not a universal proof.
 
-The leading small-deletion penalty is (p/2) log2(1/p) for fixed local dimension. The O(p) coefficient and exact general-p capacity are not determined. The strong converse is proved above the explicit upper threshold, not at an asserted exact capacity. A finite Gram computation does not prove the universal spectral or asymptotic statements. Codebook existence does not imply efficient decoding.
+First take long codes at fixed p and budget e with vanishing half-diamond error. Then for fixed local dimension and h equal to the binary entropy of p, the rate loss is max(h-e,h/2)+O(p) uniformly in the budget. The linear term and exact general-p capacity remain open. Extra block counts appear only in a converse. The strong converse applies above the explicit unrestricted upper bound. The budget-dependent converse uses vanishing error. No efficient decoder is claimed.
