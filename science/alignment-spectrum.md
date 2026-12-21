@@ -53,7 +53,7 @@ A Stinespring isometry is
 
 ```math
 V=
-\frac{1}{\sqrt{\binom{n}{k}}}
+\binom{n}{k}^{-1/2}
 \sum_{S,a}K_{S,a}\otimes|S,a\rangle_E.
 ```
 

@@ -201,6 +201,12 @@
     },
     {
       "path": "science/alignment-spectrum.md",
+      "index": 23,
+      "source_sha256": "47f67f397a8ba771bb77ae1491bc26a75190b3a8c64b37d13d7ad62dfe994742",
+      "expected_text": "\n  V\n  =\n  \n    \n      \n        (\n      \n      \n        n\n        k\n      \n      \n        )\n      \n    \n    \n      −\n      1\n      \n        /\n      \n      2\n    \n  \n  \n    ∑\n    \n      S\n      ,\n      a\n    \n  \n  \n    K\n    \n      S\n      ,\n      a\n    \n  \n  ⊗\n  |\n  S\n  ,\n  a\n  \n    ⟩\n    E\n  \n  .\n"
+    },
+    {
+      "path": "science/alignment-spectrum.md",
       "index": 26,
       "source_sha256": "e0684b7df9cd5ec7476fe4abcea642576fa04651b31b75ffda7c982348ddadbb",
       "expected_text": "\n  \n    J\n    \n      n\n      ,\n      k\n    \n  \n  =\n  (\n  \n    \n      id\n    \n    R\n  \n  ⊗\n  \n    \n      N\n    \n    \n      n\n      ,\n      k\n    \n  \n  )\n  \n    (\n  \n  |\n  \n    Φ\n    \n      \n        d\n        n\n      \n    \n  \n  ⟩\n  ⟨\n  \n    Φ\n    \n      \n        d\n        n\n      \n    \n  \n  |\n  \n    )\n  \n  ,\n  \n    \n  \n  \n    σ\n    E\n  \n  =\n  \n    \n      Tr\n    \n    B\n  \n  \n    [\n    V\n    \n      \n        I\n        A\n      \n      \n        d\n        n\n      \n    \n    \n      V\n      \n        †\n      \n    \n    ]\n  \n  .\n"
@@ -358,8 +364,8 @@
     {
       "path": "science/assistance-tradeoff.md",
       "index": 71,
-      "source_sha256": "2395aec73bbedf309b2d29632c8a7bd55aa3b1dcc6e3e8306e5e5841535d8ef7",
-      "expected_text": "\n  \n    \n      E\n    \n    U\n  \n  ‖\n  \n    Z\n    k\n  \n  \n    ‖\n    1\n  \n  ≤\n  \n    \n      \n        D\n        2\n      \n      \n        \n          D\n          2\n        \n        −\n        1\n      \n    \n    \n      K\n      r\n    \n    \n      \n        (\n      \n      \n        n\n        k\n      \n      \n        )\n      \n    \n    \n      d\n      \n        2\n        k\n        −\n        n\n      \n    \n  \n  .\n"
+      "source_sha256": "483f9646b4940f5080f2e3996eeba04e5d356ba68ad9be8167c4c2534aaddfeb",
+      "expected_text": "\n  \n    \n      E\n    \n    U\n  \n  ‖\n  \n    Z\n    k\n  \n  \n    ‖\n    1\n  \n  ≤\n  \n    \n      [\n      \n        \n          D\n          2\n        \n        \n          \n            D\n            2\n          \n          −\n          1\n        \n      \n      \n        K\n        r\n      \n      \n        \n          (\n        \n        \n          n\n          k\n        \n        \n          )\n        \n      \n      \n        d\n        \n          2\n          k\n          −\n          n\n        \n      \n      ]\n    \n    \n      1\n      \n        /\n      \n      2\n    \n  \n  .\n"
     },
     {
       "path": "science/assistance-tradeoff.md",
@@ -447,6 +453,12 @@
     },
     {
       "path": "science/coding-theorems.md",
+      "index": 16,
+      "source_sha256": "4089d83421b7a8392fee624a9c723752611907ec058d45a53d2d679bbed8868d",
+      "expected_text": "\n  \n    K\n    \n      \n        ach\n      \n    \n  \n  =\n  \n    ⌊\n    \n      1\n      +\n      ϵ\n      \n        /\n      \n      (\n      4\n      \n        a\n        \n          n\n          ,\n          k\n        \n      \n      )\n    \n    ⌋\n  \n"
+    },
+    {
+      "path": "science/coding-theorems.md",
       "index": 24,
       "source_sha256": "a09bd602ad5426017ef8e0483ff60ebf012b80d327d904075a729c450d04f3ab",
       "expected_text": "\n  \n    ϵ\n    ⋄\n  \n  ≤\n  ϵ\n  <\n  1\n"
@@ -456,6 +468,12 @@
       "index": 34,
       "source_sha256": "fae41e29077d94620605322e8125fd6e88d15a2f722910050a4bce71ac3c5858",
       "expected_text": "\n  \n    τ\n    T\n  \n  <\n  ϵ\n  <\n  1\n"
+    },
+    {
+      "path": "science/coding-theorems.md",
+      "index": 36,
+      "source_sha256": "c31d0ec7e7cd95f402df71892eee61be90aa9e5b95122acb2c3b5161eef86e67",
+      "expected_text": "\n  \n    K\n    \n      \n        ach\n      \n    \n  \n  =\n  \n    ⌊\n    \n      1\n      +\n      (\n      ϵ\n      −\n      \n        τ\n        T\n      \n      )\n      \n        /\n      \n      (\n      4\n      \n        β\n        T\n      \n      )\n    \n    ⌋\n  \n  .\n"
     },
     {
       "path": "science/coding-theorems.md",

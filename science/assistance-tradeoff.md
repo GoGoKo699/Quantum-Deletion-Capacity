@@ -107,8 +107,8 @@ Here the squared norms of all $`K^2`$ blocks add. By Cauchy–Schwarz on the $`K
 
 ```math
 \mathbb E_U\|Z_k\|_1
-\le \sqrt{\frac{D^2}{D^2-1}\frac{K}{r}
-\binom nk d^{2k-n}} .
+\le \left[\frac{D^2}{D^2-1}\frac{K}{r}
+\binom nk d^{2k-n}\right]^{1/2} .
 ```
 
 ### Recovery and choice of rates

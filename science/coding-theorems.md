@@ -51,7 +51,7 @@ In particular, for a prescribed $`0\lt \epsilon\lt 1`$, the integer
 ```math
 K_{\mathrm{ach}}
 =\left\lfloor
-\sqrt{1+\frac{\epsilon}{4a_{n,k}}}
+\sqrt{1+\epsilon/(4a_{n,k})}
 \right\rfloor
 ```
 
@@ -106,7 +106,7 @@ When $`\tau_T\lt \epsilon\lt 1`$ and $`\beta_T>0`$, a valid integer choice is
 ```math
 K_{\mathrm{ach}}
 =\left\lfloor
-\sqrt{1+\frac{\epsilon-\tau_T}{4\beta_T}}
+\sqrt{1+(\epsilon-\tau_T)/(4\beta_T)}
 \right\rfloor.
 ```
 
